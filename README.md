@@ -2,91 +2,65 @@
 
 # 🇧🇷 Awesome Healthcare Brasil
 
-### A curated collection of everything related to Brazilian Healthcare Technology, Hospital Billing, Compliance, LGPD, Standards and Financial Systems.
+### A maior biblioteca open source sobre tecnologia em saúde, faturamento hospitalar, LGPD, compliance e desenvolvimento de software para o ecossistema brasileiro.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Status](https://img.shields.io/badge/status-under%20construction-orange)
-![Contributions](https://img.shields.io/badge/contributions-welcome-brightgreen)
-![License](https://img.shields.io/github/license/Luis-Fernando-R-Bueno/awesome-healthcare-brasil)
+![Status](https://img.shields.io/badge/status-em%20desenvolvimento-orange)
+![Contribuições](https://img.shields.io/badge/contribuições-bem--vindas-brightgreen)
+![Licença](https://img.shields.io/github/license/Luis-Fernando-R-Bueno/awesome-healthcare-brasil)
 
 ---
 
-### 🇧🇷 Português • 🇺🇸 English (coming soon)
+*"Organizando o conhecimento para construir sistemas de saúde melhores."*
 
 </div>
 
 ---
 
-# 📖 About
+# 📖 Sobre
 
-Healthcare software is one of the most complex domains in software engineering.
+O desenvolvimento de sistemas para a área da saúde é um dos maiores desafios da Engenharia de Software.
 
-Unlike traditional systems, hospital software must comply with dozens of laws, standards, protocols and regulatory agencies.
+Além dos requisitos funcionais, hospitais, clínicas e operadoras precisam atender uma extensa quantidade de normas técnicas, legislações, padrões de interoperabilidade, requisitos financeiros, boas práticas de segurança e regulamentações governamentais.
 
-During the development of our undergraduate thesis, one question repeatedly emerged:
+Entretanto, esse conhecimento encontra-se disperso entre centenas de documentos oficiais, portarias, leis, manuais técnicos e sites diferentes.
 
-> **How can developers build healthcare systems if the documentation is fragmented across hundreds of websites?**
+Durante o desenvolvimento do nosso Trabalho de Conclusão de Curso (TCC), percebemos essa dificuldade na prática. Questões relacionadas à **LGPD**, **segurança da informação** e **conformidade regulatória** evidenciaram a ausência de uma referência centralizada para desenvolvedores.
 
-This repository exists to solve that problem.
+Este projeto nasce para preencher essa lacuna.
 
-Our mission is to become the largest open-source knowledge base about Brazilian Healthcare Technology.
-
-Not just another Awesome List.
-
-A modern **Library of Alexandria** dedicated to healthcare technology.
+Mais do que uma lista de links, o **Awesome Healthcare Brasil** pretende ser uma biblioteca aberta que organiza, preserva e democratiza o conhecimento sobre tecnologia em saúde no Brasil.
 
 ---
 
-# 🎯 Mission
+# 🎯 Missão
 
-To organize, preserve and democratize technical knowledge about:
-
-- Hospital Billing
-- Financial Processes
-- LGPD
-- Healthcare Compliance
-- Hospital Management
-- SUS
-- Private Insurance
-- Healthcare APIs
-- Security
-- Interoperability
-- Standards
-- Regulations
+Construir a maior base de conhecimento open source sobre desenvolvimento de software para a saúde brasileira, reunindo documentação oficial, materiais técnicos, normas, padrões, artigos e guias práticos em um único lugar.
 
 ---
 
-# 🌎 Vision
+# 🌎 Visão
 
-To become the primary reference repository for:
-
-- Students
-- Developers
-- Software Engineers
-- Hospitals
-- Researchers
-- Analysts
-- Healthcare Companies
+Ser a principal referência para estudantes, desenvolvedores, pesquisadores, profissionais de TI, hospitais e empresas que atuam no ecossistema brasileiro de tecnologia em saúde.
 
 ---
 
-# 🏛 Repository Structure
+# 🏛 Estrutura do Projeto
 
 ```
 awesome-healthcare-brasil/
 
 docs/
 
-├── billing/
-├── convênios/
+├── faturamento/
 ├── financeiro/
+├── convenios/
 ├── lgpd/
 ├── compliance/
-├── segurança/
-├── ans/
-├── sus/
+├── seguranca/
 ├── interoperabilidade/
-├── padrões/
+├── sus/
+├── ans/
 ├── cnes/
 ├── sigtap/
 ├── tiss/
@@ -97,20 +71,21 @@ docs/
 ├── apac/
 ├── aih/
 ├── indicadores/
+├── APIs/
 ├── datasets/
+├── estudos-de-caso/
 ├── artigos/
 ├── livros/
 ├── cursos/
-├── ferramentas/
-├── estudos-de-caso/
-└── glossário/
+├── glossario/
+└── ferramentas/
 ```
 
 ---
 
-# 📚 Contents
+# 📚 Conteúdo
 
-## 🏥 Hospital Billing
+## 🏥 Faturamento Hospitalar
 
 - AIH
 - APAC
@@ -119,88 +94,85 @@ docs/
 - Auditoria
 - Faturamento SUS
 - Faturamento Particular
-- Faturamento Convênios
+- Faturamento por Convênios
 
 ---
 
-## 💳 Health Insurance (Convênios)
+## 💳 Convênios
 
 - ANS
 - Operadoras
-- Regras
-- Coberturas
-- Rol ANS
-- Guias TISS
 - Elegibilidade
+- Autorizações
+- Guias TISS
+- Rol de Procedimentos
+- Coberturas
 
 ---
 
-## 💰 Financial Management
+## 💰 Gestão Financeira
 
-- Cost Centers
-- Cash Flow
-- Revenue Cycle
-- KPIs
-- Budget
-- Hospital Accounting
+- Fluxo de Caixa
+- Centros de Custos
+- Custeio Hospitalar
+- Indicadores Financeiros
+- Receita
+- Orçamento
 
 ---
 
 ## 🔒 LGPD
 
-- Law
+- Lei Geral de Proteção de Dados
+- Dados Sensíveis
+- Dados de Saúde
+- Bases Legais
+- Consentimento
 - ANPD
-- Sensitive Data
-- Healthcare Data
-- Legal Basis
-- Consent
-- Data Breach
-- Data Governance
+- Governança
 - DPO
+- Incidentes
 - Checklists
 
 ---
 
-## 🛡 Cybersecurity
+## 🛡 Segurança da Informação
 
 - ISO 27001
 - ISO 27799
 - OWASP
-- Zero Trust
+- Controle de Acesso
 - Backup
 - Disaster Recovery
-- Access Control
-- Audit Logs
+- Logs
+- Gestão de Riscos
 
 ---
 
-## 🧬 Standards
+## 🔄 Interoperabilidade
 
 - HL7
 - HL7 FHIR
-- DICOM
 - openEHR
+- DICOM
 - LOINC
 - SNOMED CT
-- ICD
-- TISS
-- TUSS
 
 ---
 
-## 🏥 SUS
+## 🏛 SUS
 
+- DATASUS
 - CNES
 - SIGTAP
-- DATASUS
-- e-SUS
 - SIH
 - SIA
+- e-SUS
 - PNI
 
 ---
 
-## ⚖ Regulations
+## ⚖ Regulamentações
 
 - Ministério da Saúde
 - ANS
@@ -213,127 +185,131 @@ docs/
 
 ---
 
-## 📊 Indicators
+## 📊 Indicadores Hospitalares
 
-- Occupancy Rate
-- Average Length of Stay
-- Readmission Rate
-- Revenue
-- Costs
-- Productivity
-
----
-
-## 🤖 Artificial Intelligence
-
-- Medical Imaging
-- NLP
-- Predictive Models
-- Clinical Decision Support
-- AI Governance
+- Taxa de Ocupação
+- Permanência Média
+- Giro de Leitos
+- Readmissão
+- Receita
+- Custos
+- Produtividade
 
 ---
 
-## 📖 Books
+## 🤖 Inteligência Artificial
 
-Books related to:
-
-- Healthcare
-- Compliance
-- Hospital Management
-- Billing
-- Security
-- Healthcare IT
+- IA aplicada à Saúde
+- Visão Computacional
+- Processamento de Linguagem Natural
+- Apoio à Decisão Clínica
+- Governança de IA
 
 ---
 
-## 🎓 Courses
+## 📄 Documentações Oficiais
 
-National and International courses about Healthcare IT.
+Documentações provenientes de órgãos oficiais como:
 
----
-
-## 📄 Scientific Papers
-
-Curated scientific publications.
-
----
-
-## 📚 Official Documentation
-
-Official documentation from:
-
-- ANS
-- DATASUS
 - Ministério da Saúde
+- DATASUS
+- ANS
 - ANPD
 - ANVISA
 - Receita Federal
 
 ---
 
-# ⭐ What makes this repository different?
+## 📖 Livros
 
-Unlike traditional Awesome Lists, this repository focuses on:
+Livros sobre:
 
-✅ Organization
-
-✅ Context
-
-✅ Official Documentation
-
-✅ Practical Guides
-
-✅ Healthcare Compliance
-
-✅ Brazilian Legislation
-
-✅ Financial Processes
-
-✅ Security
-
-✅ Software Engineering
-
-Our goal is not simply to list links.
-
-Our goal is to explain how the entire Brazilian Healthcare ecosystem works.
+- Tecnologia em Saúde
+- Compliance
+- Gestão Hospitalar
+- Segurança
+- Faturamento
+- Engenharia de Software
 
 ---
 
-# 🤝 Contributing
+## 🎓 Cursos
 
-Contributions are welcome!
-
-Please open an Issue before submitting large Pull Requests.
-
-Every contribution should preferably contain:
-
-- Official source
-- Description
-- Category
-- Language
-- Last update
+Cursos nacionais e internacionais relacionados ao desenvolvimento de sistemas para saúde.
 
 ---
 
-# 📜 License
+## 📑 Artigos Científicos
 
-Distributed under the MIT License.
+Publicações acadêmicas relacionadas ao ecossistema de tecnologia em saúde.
 
 ---
 
-# 🌟 Star History
+# ⭐ Diferenciais do Projeto
 
-If this repository helps you, consider giving it a ⭐.
+Este repositório não pretende apenas reunir links.
 
-It helps the project reach more developers and healthcare professionals.
+Nosso objetivo é organizar o conhecimento de forma estruturada, explicando como cada norma, padrão ou regulamentação se relaciona com o desenvolvimento de software para a saúde.
+
+Os conteúdos priorizam:
+
+- Documentação oficial
+- Contextualização técnica
+- Guias práticos
+- Arquitetura de sistemas
+- Compliance
+- Segurança
+- Processos financeiros
+- Desenvolvimento de Software
+
+---
+
+# 🤝 Como Contribuir
+
+Contribuições são muito bem-vindas!
+
+Antes de abrir um Pull Request, procure verificar se o material:
+
+- Possui fonte oficial;
+- Está atualizado;
+- Está classificado na categoria correta;
+- Possui uma breve descrição.
+
+---
+
+# 🗺 Roadmap
+
+- [ ] Estruturar todas as categorias principais
+- [ ] Adicionar documentação oficial dos órgãos reguladores
+- [ ] Criar glossário técnico
+- [ ] Criar guias para desenvolvedores
+- [ ] Criar fluxogramas dos processos hospitalares
+- [ ] Adicionar casos práticos
+- [ ] Disponibilizar exemplos de implementação
+- [ ] Traduzir o projeto para inglês
+
+---
+
+# 📜 Licença
+
+Distribuído sob a licença MIT.
+
+---
+
+# ⭐ Apoie o Projeto
+
+Se este repositório foi útil para você, considere deixar uma estrela.
+
+Isso ajuda o projeto a alcançar mais desenvolvedores, estudantes e profissionais da área da saúde.
 
 ---
 
 <div align="center">
 
-### "Knowledge preserved is knowledge that saves lives."
+## 📚 Biblioteca Aberta da Tecnologia em Saúde Brasileira
 
-Made with ❤️ for the Brazilian Healthcare Community.
+*"Preservar o conhecimento é contribuir para sistemas mais seguros, eficientes e humanos."*
+
+Feito com ❤️ para a comunidade brasileira.
 
 </div>
