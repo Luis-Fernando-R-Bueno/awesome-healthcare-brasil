@@ -1,6 +1,4 @@
-# Awesome Healthcare Brasil
-
-![Awesome Healthcare Brasil](banner.svg)
+# Awesome Healthcare Brasil <img align="right" width="180" src="awesome-healthcare-brasil.png" alt="Awesome Healthcare Brasil">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 ![Status](https://img.shields.io/badge/status-em%20estruturação-orange)
