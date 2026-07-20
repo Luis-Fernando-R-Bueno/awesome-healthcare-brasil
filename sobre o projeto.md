@@ -16,6 +16,7 @@ O conteúdo principal fica diretamente no `README.md` da raiz, seguindo o format
 
 ```text
 awesome-healthcare-brasil/
+├── banner.svg
 ├── README.md
 ├── LICENSE
 └── sobre o projeto.md
