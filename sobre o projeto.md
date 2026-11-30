@@ -16,11 +16,41 @@ O conteúdo principal fica diretamente no `README.md` da raiz, seguindo o format
 
 ```text
 awesome-healthcare-brasil/
-├── awesome-healthcare-brasil.png
-├── README.md
-├── LICENSE
-└── sobre o projeto.md
+├── README.md              a lista: apresentação, sumário, categorias, como contribuir e estado do projeto
+├── LICENSE                licença MIT
+└── sobre o projeto.md     identidade, missão, visão e convenções do projeto
 ```
+
+## Organização do README
+
+O `README.md` segue esta ordem:
+
+1. Apresentação: título, frase de impacto, botões e badges.
+2. Por que esta lista existe: o problema e para quem a lista serve.
+3. Como ler a lista: o formato de cada item.
+4. Sumário: tabela com as categorias e o que cada uma reúne.
+5. Categorias, cada uma com uma frase em itálico, os itens e o link para voltar ao sumário.
+6. Como contribuir, com o checklist e a prioridade de fontes.
+7. Próximos passos, estado do projeto, licença e autor.
+
+## Categorias
+
+1. Legislação e Regulamentação
+2. Órgãos Oficiais
+3. SUS
+4. Faturamento Hospitalar
+5. Convênios e Saúde Suplementar
+6. Financeiro
+7. Compliance e LGPD
+8. Segurança da Informação
+9. Interoperabilidade
+10. Desenvolvimento
+11. Pesquisa
+12. Ferramentas
+13. Inteligência Artificial
+14. Glossário e Checklists
+
+Uma nova categoria entra no README e no sumário ao mesmo tempo, e na lista acima.
 
 ## Missão
 
@@ -35,8 +65,14 @@ Ser uma referência aberta para desenvolvedores, estudantes, pesquisadores, prof
 - Conteúdo em português brasileiro.
 - Markdown puro.
 - Títulos consistentes.
-- Emojis usados apenas como apoio de navegação.
-- Referências descritas com nome, órgão, descrição, URL e categoria.
+- Emojis usados apenas como apoio de navegação, um por título de seção. Nos títulos ligados pelo sumário, usar emojis sem o seletor de variação (`U+FE0F`, como em ⚖️ ou 🗺️), que quebra a âncora do link no GitHub.
+- Referências descritas com nome, órgão, descrição, URL e categoria, em uma linha só:
+
+```markdown
+- [Nome da referência](https://link-oficial) - Descrição objetiva do que é e para que serve. Órgão: quem publica.
+```
+
+- A mesma referência pode aparecer em mais de uma categoria, com a descrição voltada para aquele uso.
 - Priorização de fontes oficiais antes de blogs, vídeos ou materiais opinativos.
 
 ## Prioridade de Fontes
