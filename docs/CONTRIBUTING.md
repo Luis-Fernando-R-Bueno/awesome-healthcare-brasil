@@ -20,17 +20,17 @@ Before you start, it helps to know two places:
 ## Pull request steps
 
 1. Fork the repository and create a branch for your change.
-2. Edit `README.md`, placing the item in the right category and in the format described below.
+2. Edit `README.md`, adding a row to the right category's table in the format described below.
 3. Go through the [submission checklist](../README.md#como-contribuir).
 4. Open the pull request explaining what you added and where the information comes from.
 5. Wait for the [automatic link check](#automatic-link-checking). If it reports a problem, fix it or explain it in the pull request.
 
 ## Writing an item
 
-Each reference takes a single line, in Portuguese:
+Each reference is one row in its category's table, in Portuguese. The columns are Referência (name and link), Descrição (description) and Órgão (publishing body):
 
 ```markdown
-- [Nome da referência](https://link-oficial) - Descrição objetiva do que é e para que serve. Órgão: quem publica.
+| [Nome da referência](https://link-oficial) | Descrição objetiva do que é e para que serve. | Órgão que publica |
 ```
 
 - **Name:** use the official name. If there is an acronym, put it in parentheses, as in `Agência Nacional de Saúde Suplementar (ANS)`.
@@ -38,6 +38,7 @@ Each reference takes a single line, in Portuguese:
 - **HTTPS:** use `https://` whenever the site supports it. If the site only responds over `http://`, keep `http://`. Changing the address would break the link.
 - **Description:** one objective sentence, in Brazilian Portuguese, saying what it is and what it is for. No opinions and no promotional language.
 - **Órgão:** who publishes the reference, so it is clear who has the final word on the subject.
+- **No pipes:** do not use the `|` character inside a cell, because it breaks the table.
 
 ### Same reference in more than one category
 
@@ -45,7 +46,7 @@ This is allowed, and intentional. Use the same name and the same link, but write
 
 ### New category
 
-Open an issue first to discuss the proposal. A new category is added at the same time to `README.md`, as a new row in its table of contents, and to the category list in [`ABOUT.md`](./ABOUT.md). Headings have no emojis.
+Open an issue first to discuss the proposal. A new category is added at the same time to `README.md` (as a level-3 section with its own table and as an entry in the Índice, both in alphabetical order) and to the category list in [`ABOUT.md`](./ABOUT.md). Headings have no emojis.
 
 ## What is not accepted
 
