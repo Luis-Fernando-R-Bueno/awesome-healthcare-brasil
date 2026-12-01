@@ -43,7 +43,7 @@ The layout is based on [awesome-repos](https://github.com/pawelborkar/awesome-re
 
 1. Header: a centered block with the title (starting with 🩺), an italic tagline, a row of tag-style links (index, how to contribute, about), the badges and the banner illustration (`assets/banner.svg`).
 2. Índice (index): a nested bulleted list linking to every group and, under it, to each of its categories.
-3. The four groups, as level-2 headings in the order below, each with an italic one-line description. Inside each group, the categories are level-3 headings in alphabetical order. Each category has a table with the columns Referência, Descrição and Órgão, followed by a link back to the index.
+3. The four groups, as level-2 headings in the order below. Each group starts with a horizontal rule (`---`) followed by a centered block (an HTML `<div align="center">`) with the heading and an italic one-line description, so groups stand out from the left-aligned categories. A horizontal rule also separates the last group from Como contribuir. Inside each group, the categories are level-3 headings in alphabetical order. Each category has a table with the columns Referência, Descrição and Órgão, followed by a link back to the index.
 4. Como contribuir: the row format, the submission checklist and a link to [`CONTRIBUTING.md`](./CONTRIBUTING.md).
 5. Estado do projeto (project status) and Autor (author).
 
@@ -91,7 +91,7 @@ Be an open reference for developers, students, researchers, IT professionals, ho
 ## Conventions
 
 - The list (`README.md`) is written in Brazilian Portuguese. Project documentation in `docs/` is written in English, with English file names.
-- Plain Markdown, except for the centered README header (an HTML `<div>`), the author block and the centered closing line.
+- Plain Markdown, except for the centered README header (an HTML `<div>`), the centered group headings, the author block and the centered closing line.
 - Consistent headings, with no emojis. The only emojis in the README are the 🩺 at the start of the main title and the heart in the closing line.
 - Each reference is one row in its category's table, in Portuguese, with name and URL, description and publishing body:
 

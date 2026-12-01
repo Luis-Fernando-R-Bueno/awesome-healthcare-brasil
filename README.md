@@ -47,9 +47,15 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: LGPD, desenvolvimento
     -   [Pesquisa](#pesquisa)
     -   [Segurança da Informação](#segurança-da-informação)
 
+---
+
+<div align="center">
+
 ## LGPD e Privacidade
 
 _Leis, regulamentos e guias para tratar dados pessoais e dados sensíveis de saúde de acordo com a LGPD._
+
+</div>
 
 ### Guias de Proteção de Dados
 
@@ -82,9 +88,15 @@ _Leis, regulamentos e guias para tratar dados pessoais e dados sensíveis de sa�
 
 **[↑ Voltar ao índice](#índice)**
 
+---
+
+<div align="center">
+
 ## Desenvolvimento de Software
 
 _APIs, padrões, terminologias e regras para quem constrói sistemas integrados ao ecossistema de saúde brasileiro._
+
+</div>
 
 ### APIs e Integrações
 
@@ -186,9 +198,15 @@ _Projetos não oficiais, mantidos por pessoas ou equipes independentes. Eles nã
 
 **[↑ Voltar ao índice](#índice)**
 
+---
+
+<div align="center">
+
 ## Páginas e Ferramentas Oficiais
 
 _Sistemas, cadastros, tabelas e consultas oficiais usados no dia a dia do SUS e da saúde suplementar._
+
+</div>
 
 ### Atenção Primária, Regulação e Vigilância
 
@@ -278,9 +296,15 @@ _Sistemas, cadastros, tabelas e consultas oficiais usados no dia a dia do SUS e 
 
 **[↑ Voltar ao índice](#índice)**
 
+---
+
+<div align="center">
+
 ## Referências de Apoio
 
 _Legislação geral, órgãos, segurança, IA, pesquisa e financiamento, que dão contexto às três frentes principais da lista._
+
+</div>
 
 ### Compliance e Transparência
 
@@ -408,6 +432,8 @@ _Legislação geral, órgãos, segurança, IA, pesquisa e financiamento, que dã
 | [CIS Controls](https://www.cisecurity.org/controls) | Conjunto priorizado de controles de segurança cibernética, útil como checklist técnico para equipes de TI. | CIS |
 
 **[↑ Voltar ao índice](#índice)**
+
+---
 
 ## Como contribuir
 
