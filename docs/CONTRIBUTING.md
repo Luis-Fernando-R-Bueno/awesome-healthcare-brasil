@@ -37,7 +37,10 @@ Each reference is one row in its category's table, in Portuguese. The columns ar
 - **Link:** point to the most specific official page on the subject, not the publishing body's home page. Prefer stable pages over files tied to a version that will be replaced (for example, a dated PDF). Avoid pages that require login.
 - **HTTPS:** use `https://` whenever the site supports it. If the site only responds over `http://`, keep `http://`. Changing the address would break the link.
 - **Description:** one objective sentence, in Brazilian Portuguese, saying what it is and what it is for. No opinions and no promotional language.
-- **Órgão:** who publishes the reference, so it is clear who has the final word on the subject.
+- **Órgão:** who publishes the reference, so it is clear who has the final word on the subject. Write each body the same way across the whole list, in Portuguese:
+  - the acronym, when the body is known by it, such as `ANS`, `ANPD`, `CFM`, `CGU`, `CNS` (Conselho Nacional de Saúde) or `OMS`;
+  - the full name for ministries, the Presidency and bodies without a well-known acronym, such as `Ministério da Saúde`, `Presidência da República` or `Secretaria de Governo Digital`;
+  - when two bodies publish together, both separated by a slash with no spaces, as in `BIREME/OPAS/OMS`.
 - **No pipes:** do not use the `|` character inside a cell, because it breaks the table.
 
 ### Where to link
