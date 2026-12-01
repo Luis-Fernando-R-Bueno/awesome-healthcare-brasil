@@ -162,6 +162,7 @@ _APIs, padrões, terminologias e regras para quem constrói sistemas integrados 
 | Referência | Descrição | Órgão |
 | --- | --- | --- |
 | [CID-10](http://www2.datasus.gov.br/cid10/V2008/cid10.htm) | Classificação Internacional de Doenças em uso no Brasil, usada na codificação de diagnósticos em AIH, APAC e guias TISS. | DATASUS |
+| [SIGTAP](http://sigtap.datasus.gov.br/) | Tabela de procedimentos, medicamentos e OPM do SUS, também usada como vocabulário de codificação na RNDS. | DATASUS |
 | [CID-11](https://icd.who.int/browse/latest-release/mms/pt) | Versão em português da 11ª revisão da Classificação Internacional de Doenças, terminologia digital com adoção prevista no Brasil a partir de 2027. | OMS |
 | [CIAP-2](https://www.gov.br/saude/pt-br/composicao/sectics/daf/cuidado-farmaceutico-no-sus/materiais-de-apoio/classificacao-internacional-de-atencao-primaria-2a-edicao-tabela-ciap-2) | Classificação Internacional de Atenção Primária, usada no e-SUS APS para registrar motivos de consulta, problemas e procedimentos. | WONCA/Ministério da Saúde |
 | [Terminologia Unificada da Saúde Suplementar (TUSS)](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss/codigos-da-tuss) | Terminologia usada para padronizar eventos e procedimentos na saúde suplementar. | ANS |
@@ -231,6 +232,7 @@ _Sistemas, cadastros, tabelas e consultas oficiais usados no dia a dia do SUS e 
 | [SIH](http://sihd.datasus.gov.br/) | Sistema de Informações Hospitalares usado para processamento de internações, AIH e produção hospitalar no SUS. | DATASUS |
 | [Versões do SIHD](http://sihd.datasus.gov.br/versao/versao.php) | Download das versões do SISAIH01, usado pelos hospitais para registrar as AIH, e do SIHD. | DATASUS |
 | [Manuais do SIH](http://sihd.datasus.gov.br/documentos/documentos_sihd2.php) | Manuais técnicos operacionais do Sistema de Informações Hospitalares, com regras de preenchimento e processamento da AIH. | DATASUS |
+| [CID-10](http://www2.datasus.gov.br/cid10/V2008/cid10.htm) | Classificação usada para informar o diagnóstico principal e os secundários na AIH e na APAC. | DATASUS |
 | [CIHA](http://ciha.datasus.gov.br/) | Comunicação de Informação Hospitalar e Ambulatorial, que registra atendimentos não financiados pelo SUS. | DATASUS |
 | [Sistemas da Atenção Especializada (SAES/DRAC)](https://www.gov.br/saude/pt-br/composicao/saes/drac/sistemas) | Relação oficial dos sistemas de produção, regulação, controle e avaliação do SUS (SIA, SIH, CIHA, SISREG e outros), com os canais de suporte de cada um. | Ministério da Saúde |
 
@@ -255,7 +257,9 @@ _Sistemas, cadastros, tabelas e consultas oficiais usados no dia a dia do SUS e 
 
 | Referência | Descrição | Órgão |
 | --- | --- | --- |
+| [ANS](https://www.gov.br/ans/) | Portal oficial da agência reguladora, ponto de partida para normas, padrões e sistemas da saúde suplementar. | ANS |
 | [Padrão TISS](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss) | Padrão obrigatório para troca de informações entre operadoras e prestadores de saúde. | ANS |
+| [Terminologia Unificada da Saúde Suplementar (TUSS)](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss/codigos-da-tuss) | Tabelas de códigos de procedimentos, materiais, medicamentos e diárias usadas no preenchimento das guias TISS. | ANS |
 | [RN nº 501/2022 (Padrão TISS)](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2022/res0501_01_04_2022.html) | Resolução normativa que estabelece o Padrão TISS obrigatório para troca de informações entre operadoras, prestadores e a ANS. | ANS |
 | [Rol de Procedimentos e Eventos em Saúde](https://www.gov.br/ans/pt-br/acesso-a-informacao/participacao-da-sociedade/atualizacao-do-rol-de-procedimentos) | Lista de procedimentos de cobertura obrigatória pelos planos de saúde conforme regras da ANS. | ANS |
 | [Consultar Dados e Planos da Operadora](https://www.gov.br/ans/pt-br/assuntos/contratacao-e-troca-de-plano/consultar-dados-e-planos-da-operadora) | Consulta do registro, da situação e dos planos das operadoras na ANS, útil para validar cadastros de convênios. | ANS |

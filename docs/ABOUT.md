@@ -98,7 +98,7 @@ Be an open reference for developers, students, researchers, IT professionals, ho
 | [Nome da referência](https://link-oficial) | Descrição objetiva do que é e para que serve. | Órgão que publica |
 ```
 
-- The same reference may appear in more than one category, with a description focused on that use.
+- The same reference may appear in more than one category whenever that is convenient for the reader, with a description focused on that use.
 - Each publishing body is written the same way in every row (acronym or full name), following the rule under "Writing an item" in [`CONTRIBUTING.md`](./CONTRIBUTING.md#writing-an-item).
 - Official sources come before blogs, videos or opinion pieces. Besides Brazilian public bodies and professional councils, the list accepts recognized international standards bodies and organizations (such as HL7, ISO, SNOMED International and WHO) and reference scientific libraries (such as SciELO and BVS).
 - Each type of reference links to a standard source (Planalto for laws, Saúde Legis for Ministry of Health ordinances, and so on), as listed under "Where to link" in [`CONTRIBUTING.md`](./CONTRIBUTING.md#where-to-link).

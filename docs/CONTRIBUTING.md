@@ -59,7 +59,9 @@ Use the same source the list already uses for each type of reference:
 
 ### Same reference in more than one category
 
-This is allowed, and intentional. Use the same name and the same link, but write the description for how it is used in that category. For example, CADSUS appears under **Cadastros Nacionais** (the registry itself) and **APIs e Integrações** (its web service), with different descriptions. Do not repeat a reference when the description would be the same.
+This is allowed, and intentional. Use the same name and the same link, but write the description for how it is used in that category. For example, CADSUS appears under **Cadastros Nacionais** (the registry itself) and **APIs e Integrações** (its web service), with different descriptions.
+
+Repeat a reference whenever it is convenient, that is, whenever someone browsing that category would expect to find it there. Ask yourself: would a reader looking only at this category miss it? If so, add it.
 
 ### New category
 
