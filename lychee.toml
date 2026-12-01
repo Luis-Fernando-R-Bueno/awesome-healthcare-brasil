@@ -23,4 +23,10 @@ accept = ["200..=299", "429"]
 exclude = [
   # Instagram blocks automated checks (author link in the README).
   '^https?://(www\.)?instagram\.com',
+  # These sites answer bots with 403 or a "one moment" challenge page, but open normally in a browser.
+  '^https?://(www\.)?bvsalud\.org',
+  '^https?://(www\.)?ibge\.gov\.br',
+  '^https?://(www\.)?iso\.org',
+  # SIH (DATASUS) is unstable: it often refuses connections, then comes back.
+  '^https?://sihd\.datasus\.gov\.br',
 ]

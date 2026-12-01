@@ -50,7 +50,7 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | --- | --- | --- |
 | [ANS](https://www.gov.br/ans/) | Portal oficial da agência reguladora do setor de saúde suplementar no Brasil. | ANS |
 | [Padrão TISS](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss) | Padrão obrigatório para troca de informações entre operadoras e prestadores de saúde. | ANS |
-| [Terminologia Unificada da Saúde Suplementar (TUSS)](https://www.gov.br/ans/pt-br/assuntos/prestadores/tiss-tuss) | Terminologia usada para padronizar eventos e procedimentos na saúde suplementar. | ANS |
+| [Terminologia Unificada da Saúde Suplementar (TUSS)](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss/codigos-da-tuss) | Terminologia usada para padronizar eventos e procedimentos na saúde suplementar. | ANS |
 | [Rol de Procedimentos e Eventos em Saúde](https://www.gov.br/ans/pt-br/acesso-a-informacao/participacao-da-sociedade/atualizacao-do-rol-de-procedimentos) | Lista de procedimentos de cobertura obrigatória pelos planos de saúde conforme regras da ANS. | ANS |
 
 **[↑ Voltar ao índice](#índice)**
@@ -60,7 +60,7 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | Referência | Descrição | Órgão |
 | --- | --- | --- |
 | [Catálogo de APIs Governamentais](https://www.gov.br/conecta/catalogo/) | Referências para consumo de APIs, integração com serviços públicos e padrões técnicos do governo. | Governo Federal |
-| [ePING](https://www.gov.br/governodigital/pt-br/governanca-de-dados/e-ping-padroes-de-interoperabilidade) | Padrões de interoperabilidade de governo eletrônico para integração entre sistemas públicos. | Governo Federal |
+| [ePING](https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/interoperabilidade/padroes-de-interoperabilidade) | Padrões de interoperabilidade de governo eletrônico para integração entre sistemas públicos. | Governo Federal |
 | [Design System GOV.BR](https://www.gov.br/ds/) | Sistema de design oficial para interfaces digitais do governo brasileiro. | Governo Federal |
 
 **[↑ Voltar ao índice](#índice)**
@@ -104,7 +104,7 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | Referência | Descrição | Órgão |
 | --- | --- | --- |
 | [Glossário ANPD](https://www.gov.br/anpd/pt-br/documentos-e-publicacoes/glossario-anpd) | Glossário oficial de proteção de dados pessoais e privacidade, incluindo conceitos úteis para dados de saúde. | ANPD |
-| [TUSS](https://www.gov.br/ans/pt-br/assuntos/prestadores/tiss-tuss) | Terminologia oficial usada na padronização de procedimentos e eventos da saúde suplementar. | ANS |
+| [TUSS](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss/codigos-da-tuss) | Terminologia oficial usada na padronização de procedimentos e eventos da saúde suplementar. | ANS |
 | [OWASP Application Security Verification Standard](https://owasp.org/www-project-application-security-verification-standard/) | Referência técnica para checklists de verificação de segurança em aplicações. | OWASP Foundation |
 
 **[↑ Voltar ao índice](#índice)**
@@ -139,7 +139,7 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | --- | --- | --- |
 | [Lei Geral de Proteção de Dados Pessoais (LGPD)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) | Lei federal que estabelece regras para tratamento de dados pessoais, incluindo dados pessoais sensíveis relacionados à saúde. | Presidência da República |
 | [Lei dos Planos de Saúde](https://www.planalto.gov.br/ccivil_03/leis/l9656.htm) | Marco legal dos planos e seguros privados de assistência à saúde. | Presidência da República |
-| [Legislação em Saúde](https://www.gov.br/saude/pt-br/acesso-a-informacao/legislacao) | Portal de normas, atos e publicações oficiais relacionados às políticas públicas de saúde. | Ministério da Saúde |
+| [Legislação em Saúde](https://www.gov.br/saude/pt-br/acesso-a-informacao/institucional/legislacao) | Página oficial de legislação do Ministério da Saúde, com acesso ao Saúde Legis, sistema de pesquisa dos atos normativos federais do SUS. | Ministério da Saúde |
 | [Lei do Prontuário Eletrônico (Lei nº 13.787/2018)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13787.htm) | Lei federal que regula a digitalização e o uso de sistemas informatizados para guarda, armazenamento e manuseio do prontuário do paciente. | Presidência da República |
 | [Lei da Telessaúde (Lei nº 14.510/2022)](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14510.htm) | Lei federal que autoriza e disciplina a prática da telessaúde em todo o território nacional, alterando a Lei Orgânica da Saúde (Lei nº 8.080/1990). | Presidência da República |
 | [Resolução CFM nº 2.314/2022](https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2022/2314) | Norma que define e regulamenta a telemedicina como forma de serviço médico mediado por tecnologias de comunicação. | Conselho Federal de Medicina |
