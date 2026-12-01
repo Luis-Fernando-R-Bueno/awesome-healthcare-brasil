@@ -40,6 +40,20 @@ Each reference is one row in its category's table, in Portuguese. The columns ar
 - **Órgão:** who publishes the reference, so it is clear who has the final word on the subject.
 - **No pipes:** do not use the `|` character inside a cell, because it breaks the table.
 
+### Where to link
+
+Use the same source the list already uses for each type of reference:
+
+| Type of reference | Link to |
+|---|---|
+| Federal laws, decrees and provisional measures | The compiled text on Planalto (`planalto.gov.br/ccivil_03`) |
+| Ministry of Health ordinances and CNS or ANS resolutions | Saúde Legis, in the Ministry of Health virtual library (`bvsms.saude.gov.br/bvs/saudelegis`) |
+| CFM resolutions | The CFM norms system (`sistemas.cfm.org.br/normas`) |
+| ANVISA resolutions (RDC) | ANVISA's official page about the resolution, such as its Q&A page. The Diário Oficial blocks automated access, so its links cannot be checked. |
+| ANPD resolutions | The resolution's page on the ANPD site or, when there is none, the Ministry of Justice digital library (`bibliotecadigital.mj.gov.br`) |
+| Systems, portals and public bodies | The system's own address or its official page on gov.br |
+| International standards and organizations | The page of the organization that publishes the standard, such as HL7, ISO, SNOMED International or WHO |
+
 ### Same reference in more than one category
 
 This is allowed, and intentional. Use the same name and the same link, but write the description for how it is used in that category. For example, SIGTAP appears under **SUS**, **Faturamento Hospitalar** and **Ferramentas**, with different descriptions.

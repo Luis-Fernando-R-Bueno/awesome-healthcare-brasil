@@ -80,7 +80,8 @@ Be an open reference for developers, students, researchers, IT professionals, ho
 ```
 
 - The same reference may appear in more than one category, with a description focused on that use.
-- Official sources come before blogs, videos or opinion pieces.
+- Official sources come before blogs, videos or opinion pieces. Besides Brazilian public bodies and professional councils, the list accepts recognized international standards bodies and organizations (such as HL7, ISO, SNOMED International and WHO) and reference scientific libraries (such as SciELO and BVS).
+- Each type of reference links to a standard source (Planalto for laws, Saúde Legis for Ministry of Health ordinances, and so on), as listed under "Where to link" in [`CONTRIBUTING.md`](./CONTRIBUTING.md#where-to-link).
 
 ## Direction
 

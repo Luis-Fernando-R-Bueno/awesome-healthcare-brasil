@@ -41,6 +41,11 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Materiais Educativos e Publicações](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes) | Guias orientativos e publicações oficiais para agentes de tratamento, encarregados e organizações. | ANPD |
 | [Programa de Integridade](https://www.gov.br/cgu/pt-br/assuntos/integridade-publica) | Referências oficiais sobre integridade pública, governança, riscos e controles. | Controladoria-Geral da União |
 | [Certificação SBIS de S-RES](https://sbis.org.br/certificacoes/certificacao-software/) | Processo criado em parceria entre SBIS e CFM que avalia qualidade, segurança, privacidade e conformidade de Sistemas de Registro Eletrônico de Saúde, incluindo o suporte legal para eliminação do papel. | Sociedade Brasileira de Informática em Saúde (SBIS) |
+| [Resolução CD/ANPD nº 2/2022](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022) | Regulamento de aplicação da LGPD para agentes de tratamento de pequeno porte, como microempresas e startups, com obrigações simplificadas e prazos diferenciados. | ANPD |
+| [Resolução CD/ANPD nº 15/2024](https://bibliotecadigital.mj.gov.br/handle/1/12879) | Regulamento de Comunicação de Incidente de Segurança, que define quando e como avisar a ANPD e os titulares, com prazo de três dias úteis. | ANPD |
+| [Resolução CD/ANPD nº 18/2024](https://bibliotecadigital.mj.gov.br/handle/1/13151) | Regulamento sobre a atuação do encarregado pelo tratamento de dados pessoais, com regras de indicação, atribuições e conflito de interesse. | ANPD |
+| [Lei de Acesso à Informação (Lei nº 12.527/2011)](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm) | Lei que regula o acesso a informações públicas, base da transparência e dos dados abertos do SUS. | Presidência da República |
+| [Portal da Transparência: Saúde](https://portaldatransparencia.gov.br/funcoes/10-saude) | Despesas do governo federal na função saúde, úteis para auditoria e controle. | Controladoria-Geral da União |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -52,6 +57,9 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Padrão TISS](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss) | Padrão obrigatório para troca de informações entre operadoras e prestadores de saúde. | ANS |
 | [Terminologia Unificada da Saúde Suplementar (TUSS)](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss/codigos-da-tuss) | Terminologia usada para padronizar eventos e procedimentos na saúde suplementar. | ANS |
 | [Rol de Procedimentos e Eventos em Saúde](https://www.gov.br/ans/pt-br/acesso-a-informacao/participacao-da-sociedade/atualizacao-do-rol-de-procedimentos) | Lista de procedimentos de cobertura obrigatória pelos planos de saúde conforme regras da ANS. | ANS |
+| [RN nº 501/2022 (Padrão TISS)](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2022/res0501_01_04_2022.html) | Resolução normativa que estabelece o Padrão TISS obrigatório para troca de informações entre operadoras, prestadores e a ANS. | ANS |
+| [D-TISS: Painel dos Dados do TISS](https://www.gov.br/ans/pt-br/acesso-a-informacao/perfil-do-setor/dados-e-indicadores-do-setor/d-tiss-painel-dos-dados-do-tiss) | Painel com quantidade e valores médios de procedimentos realizados por beneficiários de planos de saúde, a partir dos dados do TISS. | ANS |
+| [Dados Abertos da ANS](https://www.gov.br/ans/pt-br/acesso-a-informacao/perfil-do-setor/dados-abertos-1) | Bases abertas sobre operadoras, beneficiários e produção assistencial da saúde suplementar. | ANS |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -62,6 +70,10 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Catálogo de APIs Governamentais](https://www.gov.br/conecta/catalogo/) | Referências para consumo de APIs, integração com serviços públicos e padrões técnicos do governo. | Governo Federal |
 | [ePING](https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/interoperabilidade/padroes-de-interoperabilidade) | Padrões de interoperabilidade de governo eletrônico para integração entre sistemas públicos. | Governo Federal |
 | [Design System GOV.BR](https://www.gov.br/ds/) | Sistema de design oficial para interfaces digitais do governo brasileiro. | Governo Federal |
+| [Guia de Integração da RNDS](https://rnds-guia.saude.gov.br/) | Documentação técnica para sistemas enviarem e consultarem dados na Rede Nacional de Dados em Saúde. | Ministério da Saúde |
+| [Perfis FHIR da RNDS](https://simplifier.net/redenacionaldedadosemsaude) | Perfis, extensões e terminologias FHIR da Rede Nacional de Dados em Saúde, publicados no Simplifier. | Ministério da Saúde |
+| [Integração com o e-SUS APS (LEDI APS)](https://integracao.esusaps.bridge.ufsc.tech/) | Especificação para sistemas próprios enviarem dados da Atenção Primária ao e-SUS APS e ao SISAB. | Ministério da Saúde |
+| [Roteiro de Integração do Login Único](https://acesso.gov.br/roteiro-tecnico/) | Documentação para autenticar cidadãos com a conta gov.br em aplicações de saúde. | Governo Federal |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -75,6 +87,10 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Sistemas da Atenção Especializada (SAES/DRAC)](https://www.gov.br/saude/pt-br/composicao/saes/drac/sistemas) | Relação oficial dos sistemas de produção, regulação, controle e avaliação do SUS (SIA, SIH, CIHA, SISREG e outros), com os canais de suporte de cada um. | Ministério da Saúde |
 | [CID-10](http://www2.datasus.gov.br/cid10/V2008/cid10.htm) | Classificação Internacional de Doenças em uso no Brasil, usada na codificação de diagnósticos em AIH, APAC e guias TISS. | DATASUS |
 | [Classificação Brasileira de Ocupações (CBO)](https://cbo.mte.gov.br/cbosite/pages/home.jsf) | Classificação usada para identificar o profissional executante e validar a compatibilidade entre ocupação e procedimento no SIGTAP e nas guias TISS. | Ministério do Trabalho e Emprego |
+| [Manuais do SIH](http://sihd.datasus.gov.br/documentos/documentos_sihd2.php) | Manuais técnicos operacionais do Sistema de Informações Hospitalares, com regras de preenchimento e processamento da AIH. | DATASUS |
+| [Documentos do SIA](https://sia.datasus.gov.br/documentos/documentos.php) | Manuais, notas técnicas e cronogramas do Sistema de Informações Ambulatoriais, incluindo a operação do BPA e da APAC. | DATASUS |
+| [Preços de Medicamentos (CMED)](https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos) | Listas de preços máximos de medicamentos definidas pela Câmara de Regulação do Mercado de Medicamentos, referência para cobrança. | ANVISA |
+| [CIHA](http://ciha.datasus.gov.br/) | Comunicação de Informação Hospitalar e Ambulatorial, que registra atendimentos não financiados pelo SUS. | DATASUS |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -86,6 +102,9 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [CNES](https://cnes.datasus.gov.br/) | Ferramenta oficial para consulta de estabelecimentos, equipes, profissionais e serviços de saúde. | DATASUS |
 | [SIGTAP](http://sigtap.datasus.gov.br/) | Ferramenta oficial para consulta de procedimentos, regras e atributos da tabela SUS. | DATASUS |
 | [Componentes do Padrão TISS](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss/padrao-tiss-historico-das-versoes-dos-componentes-do-padrao-tiss) | Histórico de versões e vigências de cada componente do TISS, incluindo o Componente de Comunicação, cujos schemas XML (XSD) e WSDL servem para gerar e validar as mensagens entre operadoras e prestadores. | ANS |
+| [Portal de Dados Abertos do SUS](https://dadosabertos.saude.gov.br/) | Portal de dados abertos do Ministério da Saúde (antigo OpenDATASUS), com conjuntos de dados de sistemas do SUS para download. | Ministério da Saúde |
+| [Validar](https://validar.iti.gov.br/) | Validador oficial de assinaturas digitais, útil para conferir receitas e documentos de saúde assinados eletronicamente. | ITI |
+| [Portal Brasileiro de Dados Abertos](https://dados.gov.br/) | Catálogo federal de dados abertos, com bases de saúde publicadas por diversos órgãos. | Governo Federal |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -95,7 +114,7 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | --- | --- | --- |
 | [Fundo Nacional de Saúde](https://portalfns.saude.gov.br/) | Portal de informações sobre transferências, financiamento e execução orçamentária de recursos federais da saúde. | Ministério da Saúde |
 | [SIOPS](https://www.gov.br/saude/pt-br/acesso-a-informacao/siops) | Sistema de Informações sobre Orçamentos Públicos em Saúde. | Ministério da Saúde |
-| [Contas de Saúde](https://www.ibge.gov.br/estatisticas/sociais/saude.html) | Publicações e indicadores oficiais sobre despesas, consumo e financiamento da saúde no Brasil. | IBGE |
+| [Conta-Satélite de Saúde](https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais/9056-conta-satelite-de-saude.html) | Estatísticas oficiais sobre produção, consumo e financiamento de bens e serviços de saúde no Brasil. | IBGE |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -106,6 +125,8 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Glossário ANPD](https://www.gov.br/anpd/pt-br/documentos-e-publicacoes/glossario-anpd) | Glossário oficial de proteção de dados pessoais e privacidade, incluindo conceitos úteis para dados de saúde. | ANPD |
 | [TUSS](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss/codigos-da-tuss) | Terminologia oficial usada na padronização de procedimentos e eventos da saúde suplementar. | ANS |
 | [OWASP Application Security Verification Standard](https://owasp.org/www-project-application-security-verification-standard/) | Referência técnica para checklists de verificação de segurança em aplicações. | OWASP Foundation |
+| [DeCS: Descritores em Ciências da Saúde](https://decs.bvsalud.org/) | Vocabulário controlado trilíngue para indexação e busca de literatura científica em saúde. | BIREME/OPAS/OMS |
+| [Terminologia da Saúde](https://bvsms.saude.gov.br/terminologia/) | Glossários temáticos, siglas e termos padronizados do Ministério da Saúde. | Ministério da Saúde |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -117,6 +138,9 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Recomendações sobre Ética da Inteligência Artificial](https://www.unesco.org/en/artificial-intelligence/recommendation-ethics) | Referência internacional para princípios éticos, governança e impacto social de sistemas de IA. | UNESCO |
 | [WHO Guidance on Artificial Intelligence for Health](https://www.who.int/health-topics/artificial-intelligence) | Orientações internacionais sobre governança, segurança, validação e uso responsável de IA em saúde. | World Health Organization |
 | [Software como Dispositivo Médico (RDC nº 657/2022)](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2022/software-como-dispositivo-medico-perguntas-e-respostas) | Regra que também alcança softwares com IA quando têm finalidade médica, como apoio a diagnóstico ou cálculo de dose, exigindo regularização na ANVISA. | ANVISA |
+| [Plano Brasileiro de Inteligência Artificial (PBIA)](https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/transformacaodigital/plano-brasileiro-de-inteligencia-artificial) | Plano nacional de IA para 2024-2028, com ações em infraestrutura, formação, serviços públicos e inovação. | Ministério da Ciência, Tecnologia e Inovação |
+| [PL nº 2.338/2023](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262) | Projeto de lei do marco regulatório da inteligência artificial no Brasil. A página mostra a tramitação atualizada. | Câmara dos Deputados |
+| [Ethics and Governance of Artificial Intelligence for Health](https://www.who.int/publications/i/item/9789240029200) | Documento com princípios éticos e recomendações de governança para o uso de IA em saúde. | World Health Organization |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -130,6 +154,12 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [DICOM](https://www.dicomstandard.org/) | Padrão internacional para imagens médicas e informações associadas. | DICOM Standards Committee |
 | [Rede Nacional de Dados em Saúde (RNDS)](https://www.gov.br/saude/pt-br/composicao/seidigi/rnds) | Estratégia nacional para integração e compartilhamento de informações em saúde no Brasil. | Ministério da Saúde |
 | [CID-11](https://icd.who.int/browse/latest-release/mms/pt) | Versão em português da 11ª revisão da Classificação Internacional de Doenças, terminologia digital com adoção prevista no Brasil a partir de 2027. | Organização Mundial da Saúde |
+| [Portaria GM/MS nº 2.073/2011](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2011/prt2073_31_08_2011.html) | Regulamenta o uso de padrões de interoperabilidade e informação em saúde nos sistemas de informação do SUS. | Ministério da Saúde |
+| [Portaria GM/MS nº 1.434/2020](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2020/prt1434_01_06_2020_rep.html) | Institui o Programa Conecte SUS e a Rede Nacional de Dados em Saúde (RNDS), com regras para adoção de padrões de interoperabilidade. | Ministério da Saúde |
+| [CIAP-2](https://www.gov.br/saude/pt-br/composicao/sectics/daf/cuidado-farmaceutico-no-sus/materiais-de-apoio/classificacao-internacional-de-atencao-primaria-2a-edicao-tabela-ciap-2) | Classificação Internacional de Atenção Primária, usada no e-SUS APS para registrar motivos de consulta, problemas e procedimentos. | WONCA / Ministério da Saúde |
+| [SNOMED CT](https://www.snomed.org/) | Terminologia clínica internacional para representar diagnósticos, achados e procedimentos em registros eletrônicos. | SNOMED International |
+| [LOINC](https://loinc.org/) | Padrão internacional de códigos para exames laboratoriais e observações clínicas. | Regenstrief Institute |
+| [IHE](https://www.ihe.net/) | Perfis de integração que mostram como combinar padrões como HL7 e DICOM em fluxos clínicos reais. | IHE International |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -144,6 +174,15 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Lei da Telessaúde (Lei nº 14.510/2022)](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14510.htm) | Lei federal que autoriza e disciplina a prática da telessaúde em todo o território nacional, alterando a Lei Orgânica da Saúde (Lei nº 8.080/1990). | Presidência da República |
 | [Resolução CFM nº 2.314/2022](https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2022/2314) | Norma que define e regulamenta a telemedicina como forma de serviço médico mediado por tecnologias de comunicação. | Conselho Federal de Medicina |
 | [Software como Dispositivo Médico (RDC nº 657/2022)](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2022/software-como-dispositivo-medico-perguntas-e-respostas) | Perguntas e respostas oficiais sobre a RDC nº 657/2022, que trata da regularização de software como dispositivo médico (SaMD), inclusive os desenvolvidos internamente por serviços de saúde. | ANVISA |
+| [Lei Orgânica da Saúde (Lei nº 8.080/1990)](https://www.planalto.gov.br/ccivil_03/leis/l8080.htm) | Lei que dispõe sobre as condições para promoção, proteção e recuperação da saúde e sobre a organização e o funcionamento do SUS. | Presidência da República |
+| [Lei nº 8.142/1990](https://www.planalto.gov.br/ccivil_03/leis/l8142.htm) | Lei sobre a participação da comunidade na gestão do SUS e as transferências intergovernamentais de recursos da saúde. | Presidência da República |
+| [Decreto nº 7.508/2011](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm) | Regulamenta a Lei nº 8.080/1990 quanto à organização do SUS, ao planejamento, à assistência à saúde e à articulação interfederativa. | Presidência da República |
+| [Lei das Assinaturas Eletrônicas (Lei nº 14.063/2020)](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14063.htm) | Lei sobre o uso de assinaturas eletrônicas em interações com entes públicos e em questões de saúde, como receitas e atestados. | Presidência da República |
+| [MP nº 2.200-2/2001 (ICP-Brasil)](https://www.planalto.gov.br/ccivil_03/mpv/antigas_2001/2200-2.htm) | Institui a Infraestrutura de Chaves Públicas Brasileira, base da certificação digital usada em prescrições e prontuários eletrônicos. | Presidência da República |
+| [Resolução CFM nº 2.299/2021](https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2021/2299) | Norma que regulamenta a emissão de documentos médicos eletrônicos, como prescrições, atestados e laudos. | Conselho Federal de Medicina |
+| [Resolução CFM nº 1.638/2002](https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2002/1638) | Define o prontuário médico e torna obrigatória a Comissão de Revisão de Prontuários nas instituições de saúde. | Conselho Federal de Medicina |
+| [Dispositivos Médicos (RDC nº 751/2022)](https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/produtos-para-a-saude/manuais/perguntas-respostas-rdc-751-de-2022) | Perguntas e respostas oficiais sobre a RDC nº 751/2022, que trata de classificação de risco, regimes de notificação e registro e rotulagem de dispositivos médicos. | ANVISA |
+| [Lei do Governo Digital (Lei nº 14.129/2021)](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm) | Lei com princípios, regras e instrumentos para o Governo Digital e o aumento da eficiência pública. | Presidência da República |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -163,6 +202,18 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Conselho Federal de Psicologia (CFP)](https://site.cfp.org.br/) | Autarquia que normatiza e fiscaliza o exercício da psicologia, incluindo regras para atendimento psicológico on-line. | CFP |
 | [Conselho Federal de Fisioterapia e Terapia Ocupacional (COFFITO)](https://www.coffito.gov.br/) | Autarquia que normatiza e fiscaliza o exercício da fisioterapia e da terapia ocupacional. | COFFITO |
 | [Conselho Federal de Nutrição (CFN)](https://cfn.org.br/) | Autarquia que normatiza e fiscaliza o exercício da nutrição. | CFN |
+| [Conselho Federal de Biomedicina (CFBM)](https://cfbm.gov.br/) | Autarquia que normatiza e fiscaliza o exercício da biomedicina. | CFBM |
+| [Conselho Federal de Fonoaudiologia (CFFa)](https://fonoaudiologia.org.br/) | Autarquia que normatiza e fiscaliza o exercício da fonoaudiologia. | CFFa |
+| [Conselho Federal de Serviço Social (CFESS)](https://www.cfess.org.br/) | Autarquia que normatiza e fiscaliza o exercício do serviço social. | CFESS |
+| [Conselho Federal de Educação Física (CONFEF)](https://www.confef.org.br/) | Autarquia que normatiza e fiscaliza o exercício da educação física. | CONFEF |
+| [Conselho Federal de Biologia (CFBio)](https://cfbio.gov.br/) | Autarquia que normatiza e fiscaliza o exercício da biologia. | CFBio |
+| [Conselho Federal de Medicina Veterinária (CFMV)](https://www.cfmv.gov.br/) | Autarquia que normatiza e fiscaliza o exercício da medicina veterinária. | CFMV |
+| [Secretaria de Informação e Saúde Digital (SEIDIGI)](https://www.gov.br/saude/pt-br/composicao/seidigi) | Secretaria que coordena a política de informação e saúde digital do SUS, incluindo o DATASUS e a RNDS. | Ministério da Saúde |
+| [Conselho Nacional de Saúde (CNS)](https://www.gov.br/conselho-nacional-de-saude/pt-br) | Instância de controle social do SUS, responsável também pelas normas de ética em pesquisa com seres humanos. | Ministério da Saúde |
+| [Instituto Nacional de Tecnologia da Informação (ITI)](https://www.gov.br/iti/pt-br) | Autarquia que mantém a ICP-Brasil, infraestrutura oficial de certificação digital. | ITI |
+| [Conselho Nacional de Secretários de Saúde (CONASS)](https://www.conass.org.br/) | Entidade que representa os secretários estaduais de saúde na gestão do SUS. | CONASS |
+| [Conselho Nacional de Secretarias Municipais de Saúde (CONASEMS)](https://portal.conasems.org.br/) | Entidade que representa os secretários municipais de saúde na gestão do SUS. | CONASEMS |
+| [Fundação Oswaldo Cruz (Fiocruz)](https://fiocruz.br/) | Instituição de pesquisa e desenvolvimento em saúde pública vinculada ao Ministério da Saúde. | Fiocruz |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -173,6 +224,10 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Plataforma Brasil](https://plataformabrasil.saude.gov.br/) | Base nacional para registro e acompanhamento de pesquisas envolvendo seres humanos. | Ministério da Saúde |
 | [Comissão Nacional de Ética em Pesquisa (CONEP)](https://conselho.saude.gov.br/comissoes-cns/conep/) | Instância nacional responsável por normas e acompanhamento ético de pesquisas envolvendo seres humanos. | Conselho Nacional de Saúde |
 | [Biblioteca Virtual em Saúde (BVS)](https://bvsalud.org/) | Portal de informação científica e técnica em saúde para acesso a bases bibliográficas e publicações. | BIREME/OPAS/OMS |
+| [Resolução CNS nº 466/2012](https://bvsms.saude.gov.br/bvs/saudelegis/cns/2013/res0466_12_12_2012.html) | Diretrizes e normas regulamentadoras de pesquisas envolvendo seres humanos no Brasil. | Conselho Nacional de Saúde |
+| [Registro Brasileiro de Ensaios Clínicos (ReBEC)](https://ensaiosclinicos.gov.br/) | Plataforma oficial de acesso aberto para registro de ensaios clínicos realizados no Brasil. | Fiocruz |
+| [SciELO Brasil](https://www.scielo.br/) | Biblioteca eletrônica de periódicos científicos brasileiros em acesso aberto. | SciELO |
+| [Portal de Periódicos CAPES](https://www.periodicos.capes.gov.br/) | Acesso a periódicos e bases científicas para instituições de ensino e pesquisa. | CAPES |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -184,6 +239,11 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Cartilha de Segurança para Internet](https://cartilha.cert.br/) | Material brasileiro de referência sobre segurança, proteção de dados, senhas, golpes e boas práticas digitais. | CERT.br |
 | [OWASP Top 10](https://owasp.org/www-project-top-ten/) | Referência internacional sobre riscos críticos de segurança em aplicações web. | OWASP Foundation |
 | [ISO/IEC 27001](https://www.iso.org/standard/27001) | Norma internacional para sistemas de gestão de segurança da informação. | ISO |
+| [Programa de Privacidade e Segurança da Informação (PPSI)](https://www.gov.br/governodigital/pt-br/privacidade-e-seguranca/ppsi-2.0) | Framework oficial de controles de privacidade e segurança para órgãos do governo federal, com guias e modelos reutilizáveis. | Secretaria de Governo Digital |
+| [ISO 27799](https://www.iso.org/standard/84647.html) | Norma internacional com controles de segurança da informação específicos para a saúde, baseada na ISO/IEC 27002. | ISO |
+| [ISO/IEC 27701](https://www.iso.org/standard/27701) | Norma internacional para sistemas de gestão da privacidade da informação. | ISO |
+| [CTIR Gov](https://www.gov.br/ctir/pt-br) | Centro de prevenção, tratamento e resposta a incidentes cibernéticos do governo federal, com alertas e recomendações. | GSI/PR |
+| [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) | Framework internacional para gestão de riscos de cibersegurança. | NIST |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -197,6 +257,13 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Sistemas da Atenção Especializada (SAES/DRAC)](https://www.gov.br/saude/pt-br/composicao/saes/drac/sistemas) | Página oficial com endereços e canais de suporte de sistemas como CNES, SIGTAP, SIA, SIH, CIHA e SISREG. | Ministério da Saúde |
 | [CNS - Cartão Nacional de Saúde (CADSUS)](https://www.gov.br/conecta/catalogo/apis/cadsus-cadastro-de-usuarios-do-sus) | Web service do Cadastro Nacional de Usuários do SUS (CADSUS), base do número do Cartão Nacional de Saúde que identifica o cidadão nos sistemas do SUS. | Ministério da Saúde |
 | [e-SUS APS](https://sisaps.saude.gov.br/esus/) | Estratégia e sistemas (PEC e CDS) para registro e informatização da Atenção Primária à Saúde, com envio de dados ao SISAB. | Ministério da Saúde |
+| [Estratégia de Saúde Digital para o Brasil 2020-2028](https://bvsms.saude.gov.br/bvs/publicacoes/estrategia_saude_digital_Brasil.pdf) | Documento que orienta a transformação digital do SUS até 2028, com visão, prioridades e plano de ação. | Ministério da Saúde |
+| [Meu SUS Digital](https://www.gov.br/saude/pt-br/composicao/seidigi/meususdigital) | Aplicativo oficial do cidadão para consultar dados de saúde registrados no SUS, como vacinas e atendimentos. | Ministério da Saúde |
+| [SISAB](https://sisaps.saude.gov.br/sistemas/sisab/) | Sistema de Informação em Saúde para a Atenção Básica, que recebe a produção registrada no e-SUS APS. | Ministério da Saúde |
+| [SINAN](https://www.gov.br/saude/pt-br/composicao/svsa/sistemas-de-informacao/sinan) | Sistema de Informação de Agravos de Notificação, usado para registrar doenças e agravos de notificação compulsória. | Ministério da Saúde |
+| [SIM](https://www.gov.br/saude/pt-br/composicao/svsa/sistemas-de-informacao/sim) | Sistema de Informações sobre Mortalidade, alimentado pela Declaração de Óbito. | Ministério da Saúde |
+| [SINASC](https://www.gov.br/saude/pt-br/composicao/svsa/sistemas-de-informacao/sinasc) | Sistema de Informações sobre Nascidos Vivos, alimentado pela Declaração de Nascido Vivo. | Ministério da Saúde |
+| [SISREG](https://sisregiii.saude.gov.br/) | Sistema de regulação para gerenciar a oferta de consultas, exames e leitos no SUS. | Ministério da Saúde |
 
 **[↑ Voltar ao índice](#índice)**
 
