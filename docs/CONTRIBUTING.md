@@ -1,0 +1,84 @@
+# 🌱 Contributing
+
+Thank you for helping improve **Awesome Healthcare Brasil**! This guide explains how to suggest references, how to write each item and what happens after you submit a contribution.
+
+The list itself is written in Brazilian Portuguese, and so is every item you add to it. This guide is in English, like the rest of the project documentation.
+
+Before you start, it helps to know two places:
+
+- [`README.md`](../README.md) is the list. References are added there, and it also holds the [submission checklist](../README.md#-como-contribuir).
+- [`ABOUT.md`](./ABOUT.md) covers the project's mission, vision and conventions.
+
+## Ways to contribute
+
+| You want to... | Do this |
+|---|---|
+| Suggest a reference without editing files | Open an **issue** with the name, the official link, the publishing body, the category and why the reference is useful for healthcare technology in Brazil. |
+| Add a reference yourself | Open a **pull request** following the steps below. |
+| Report a broken link, a new address or a wrong description | Open an **issue** or a **pull request** with the fix and a source that backs it up. |
+
+## Pull request steps
+
+1. Fork the repository and create a branch for your change.
+2. Edit `README.md`, placing the item in the right category and in the format described below.
+3. Go through the [submission checklist](../README.md#-como-contribuir).
+4. Open the pull request explaining what you added and where the information comes from.
+5. Wait for the [automatic link check](#-automatic-link-checking). If it reports a problem, fix it or explain it in the pull request.
+
+## Writing an item
+
+Each reference takes a single line, in Portuguese:
+
+```markdown
+- [Nome da referência](https://link-oficial) - Descrição objetiva do que é e para que serve. Órgão: quem publica.
+```
+
+- **Name:** use the official name. If there is an acronym, put it in parentheses, as in `Agência Nacional de Saúde Suplementar (ANS)`.
+- **Link:** point to the most specific official page on the subject, not the publishing body's home page. Prefer stable pages over files tied to a version that will be replaced (for example, a dated PDF). Avoid pages that require login.
+- **HTTPS:** use `https://` whenever the site supports it. If the site only responds over `http://`, keep `http://`. Changing the address would break the link.
+- **Description:** one objective sentence, in Brazilian Portuguese, saying what it is and what it is for. No opinions and no promotional language.
+- **Órgão:** who publishes the reference, so it is clear who has the final word on the subject.
+
+### Same reference in more than one category
+
+This is allowed, and intentional. Use the same name and the same link, but write the description for how it is used in that category. For example, SIGTAP appears under **SUS**, **Faturamento Hospitalar** and **Ferramentas**, with different descriptions.
+
+### New category
+
+Open an issue first to discuss the proposal. A new category is added at the same time to `README.md`, to its table of contents and to the category list in [`ABOUT.md`](./ABOUT.md). In the heading, use an emoji without the variation selector (`U+FE0F`), because it breaks the link anchor on GitHub.
+
+## What is not accepted
+
+- Blogs, videos and opinion pieces when official documentation exists on the same subject.
+- Product or company pages with a commercial purpose.
+- Shortened links or links with tracking parameters.
+
+## 🔎 Automatic link checking
+
+A GitHub Action ([`.github/workflows/links.yml`](../.github/workflows/links.yml)) uses [lychee](https://lychee.cli.rs/) to test every link in the Markdown files. Its configuration is in [`lychee.toml`](../lychee.toml).
+
+| When it runs | What happens if a link is broken |
+|---|---|
+| On pull requests and pushes to `main` that change `.md` files | The check fails and the report appears in the run summary. |
+| Every Monday at 06:00 Brasília time | It opens an issue labeled `broken-links`, or updates the one already open. |
+| Manually, from the **Actions** tab | Same behavior as the weekly run. |
+
+### When the link works but the check fails
+
+Some portals block bots or do not respond to servers outside Brazil. If the link opens fine in your browser:
+
+1. Add a regular expression for the address to the `exclude` list in [`lychee.toml`](../lychee.toml).
+2. Write a comment above it explaining why the site was excluded.
+3. Exclude only what is needed (the domain or the page), never a broad pattern.
+
+### Running the check locally
+
+With [lychee installed](https://lychee.cli.rs/guides/getting-started/), run from the repository root:
+
+```bash
+lychee --config lychee.toml './**/*.md'
+```
+
+## License
+
+By contributing, you agree that your contribution will be distributed under the project's [MIT license](../LICENSE).

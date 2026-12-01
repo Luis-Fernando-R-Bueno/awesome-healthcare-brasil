@@ -28,39 +28,6 @@
 
 ---
 
-## 💡 Por que esta lista existe
-
-Quem desenvolve para a saúde no Brasil precisa entender SIGTAP, TISS, TUSS, CNES, RNDS, LGPD, FHIR e muito mais. O problema é **encontrar**.
-
-As referências ficam espalhadas entre portais do governo, páginas de agências reguladoras, sites de organizações internacionais e documentos que mudam de endereço. Quem chega na área precisa procurar em dez lugares, e nem sempre sabe qual fonte é a oficial.
-
-O **Awesome Healthcare Brasil** junta tudo isso em uma lista única, com curadoria:
-
-| | Para quem | O que muda |
-|:---:|---|---|
-| 💻 | **Desenvolvedores** | As normas, tabelas e padrões que viram regra de negócio, com o link oficial e o órgão responsável. |
-| 🏥 | **Hospitais, clínicas e operadoras** | Um ponto de partida para equipes de TI, faturamento, auditoria e compliance. |
-| 🎓 | **Estudantes e pesquisadores** | Um mapa do ecossistema de saúde digital brasileiro, do SUS à saúde suplementar. |
-| 🇧🇷 | **O setor** | Mais sistemas integrados, mais conformidade e menos tempo perdido procurando a fonte certa. |
-
-Este projeto não é apenas uma coleção de links. A proposta é reunir fontes confiáveis e evoluir cada tema com contexto técnico: o que é, para que serve, como funciona, como se conecta a outros sistemas e como pode ser usado no desenvolvimento de software.
-
----
-
-## 🧭 Como ler a lista
-
-Cada referência segue o mesmo formato:
-
-```text
-[Nome da referência](link oficial) - Descrição objetiva do que é e para que serve. Órgão: quem publica.
-```
-
-* 🏛 **Fonte oficial primeiro:** sites `.gov.br`, DATASUS, ANS, ANPD, ANVISA e organizações internacionais reconhecidas vêm antes de blogs, vídeos ou materiais opinativos.
-* 🏷 **Órgão sempre informado:** para saber de quem é a palavra final sobre cada tema.
-* 🔁 **Repetição de propósito:** uma mesma referência (como o SIGTAP ou o CNES) pode aparecer em mais de uma categoria, com a descrição voltada para aquele uso.
-
----
-
 ## 📚 Sumário
 
 | Categoria | O que reúne |
@@ -89,6 +56,10 @@ _Leis, normas e bases regulatórias que impactam sistemas de saúde no Brasil._
 - [Lei Geral de Proteção de Dados Pessoais (LGPD)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) - Lei federal que estabelece regras para tratamento de dados pessoais, incluindo dados pessoais sensíveis relacionados à saúde. Órgão: Presidência da República.
 - [Lei dos Planos de Saúde](https://www.planalto.gov.br/ccivil_03/leis/l9656.htm) - Marco legal dos planos e seguros privados de assistência à saúde. Órgão: Presidência da República.
 - [Legislação em Saúde](https://www.gov.br/saude/pt-br/acesso-a-informacao/legislacao) - Portal de normas, atos e publicações oficiais relacionados às políticas públicas de saúde. Órgão: Ministério da Saúde.
+- [Lei do Prontuário Eletrônico (Lei nº 13.787/2018)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13787.htm) - Lei federal que regula a digitalização e o uso de sistemas informatizados para guarda, armazenamento e manuseio do prontuário do paciente. Órgão: Presidência da República.
+- [Lei da Telessaúde (Lei nº 14.510/2022)](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14510.htm) - Lei federal que autoriza e disciplina a prática da telessaúde em todo o território nacional, alterando a Lei Orgânica da Saúde (Lei nº 8.080/1990). Órgão: Presidência da República.
+- [Resolução CFM nº 2.314/2022](https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2022/2314) - Norma que define e regulamenta a telemedicina como forma de serviço médico mediado por tecnologias de comunicação. Órgão: Conselho Federal de Medicina.
+- [Software como Dispositivo Médico (RDC nº 657/2022)](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2022/software-como-dispositivo-medico-perguntas-e-respostas) - Perguntas e respostas oficiais sobre a RDC nº 657/2022, que trata da regularização de software como dispositivo médico (SaMD), inclusive os desenvolvidos internamente por serviços de saúde. Órgão: ANVISA.
 
 **[⬆ voltar ao sumário](#-sumário)**
 
@@ -101,6 +72,13 @@ _Instituições públicas e reguladoras que publicam sistemas, normas, dados e o
 - [Agência Nacional de Saúde Suplementar (ANS)](https://www.gov.br/ans/) - Agência reguladora do setor de planos privados de assistência à saúde. Órgão: ANS.
 - [Autoridade Nacional de Proteção de Dados (ANPD)](https://www.gov.br/anpd/) - Autoridade responsável por zelar, implementar e fiscalizar o cumprimento da LGPD. Órgão: ANPD.
 - [Agência Nacional de Vigilância Sanitária (ANVISA)](https://www.gov.br/anvisa/) - Agência reguladora de vigilância sanitária, produtos, serviços e ambientes sujeitos à regulação sanitária. Órgão: ANVISA.
+- [Conselho Federal de Medicina (CFM)](https://portal.cfm.org.br/) - Autarquia que normatiza e fiscaliza o exercício da medicina, com resoluções sobre prontuário, telemedicina e documentos médicos. Órgão: CFM.
+- [Conselho Federal de Enfermagem (Cofen)](https://www.cofen.gov.br/) - Autarquia que normatiza e fiscaliza o exercício da enfermagem, incluindo regras sobre registros e processo de enfermagem. Órgão: Cofen.
+- [Conselho Federal de Farmácia (CFF)](https://site.cff.org.br/) - Autarquia que normatiza e fiscaliza o exercício da farmácia, incluindo serviços farmacêuticos e dispensação. Órgão: CFF.
+- [Conselho Federal de Odontologia (CFO)](https://website.cfo.org.br/) - Autarquia que normatiza e fiscaliza o exercício da odontologia, incluindo regras sobre prontuário odontológico. Órgão: CFO.
+- [Conselho Federal de Psicologia (CFP)](https://site.cfp.org.br/) - Autarquia que normatiza e fiscaliza o exercício da psicologia, incluindo regras para atendimento psicológico on-line. Órgão: CFP.
+- [Conselho Federal de Fisioterapia e Terapia Ocupacional (COFFITO)](https://www.coffito.gov.br/) - Autarquia que normatiza e fiscaliza o exercício da fisioterapia e da terapia ocupacional. Órgão: COFFITO.
+- [Conselho Federal de Nutrição (CFN)](https://cfn.org.br/) - Autarquia que normatiza e fiscaliza o exercício da nutrição. Órgão: CFN.
 
 **[⬆ voltar ao sumário](#-sumário)**
 
@@ -111,7 +89,9 @@ _Sistemas, cadastros e portais oficiais usados na operação, gestão e integra�
 - [CNES](https://cnes.datasus.gov.br/) - Cadastro Nacional de Estabelecimentos de Saúde, referência para identificação e caracterização de unidades de saúde. Órgão: DATASUS.
 - [SIGTAP](http://sigtap.datasus.gov.br/) - Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS. Órgão: DATASUS.
 - [DATASUS](https://datasus.saude.gov.br/) - Portal de dados, sistemas e informações de saúde pública usados na gestão do SUS. Órgão: Ministério da Saúde.
-- [Sistemas da Atenção Especializada](https://www.gov.br/saude/pt-br/composicao/saes/drac/sistemas) - Página oficial com sistemas como CNES, SIGTAP, SIA, SIH, CIHA e SISREG. Órgão: Ministério da Saúde.
+- [Sistemas da Atenção Especializada (SAES/DRAC)](https://www.gov.br/saude/pt-br/composicao/saes/drac/sistemas) - Página oficial com endereços e canais de suporte de sistemas como CNES, SIGTAP, SIA, SIH, CIHA e SISREG. Órgão: Ministério da Saúde.
+- [CNS - Cartão Nacional de Saúde (CADSUS)](https://www.gov.br/conecta/catalogo/apis/cadsus-cadastro-de-usuarios-do-sus) - Web service do Cadastro Nacional de Usuários do SUS (CADSUS), base do número do Cartão Nacional de Saúde que identifica o cidadão nos sistemas do SUS. Órgão: Ministério da Saúde.
+- [e-SUS APS](https://sisaps.saude.gov.br/esus/) - Estratégia e sistemas (PEC e CDS) para registro e informatização da Atenção Primária à Saúde, com envio de dados ao SISAB. Órgão: Ministério da Saúde.
 
 **[⬆ voltar ao sumário](#-sumário)**
 
@@ -120,9 +100,11 @@ _Sistemas, cadastros e portais oficiais usados na operação, gestão e integra�
 _Referências para codificação, produção, auditoria e processamento financeiro-assistencial._
 
 - [SIGTAP](http://sigtap.datasus.gov.br/) - Tabela oficial de procedimentos, medicamentos e OPM do SUS, essencial para faturamento, regras de compatibilidade e codificação. Órgão: DATASUS.
-- [SIA](http://sia.datasus.gov.br/) - Sistema de Informações Ambulatoriais usado para processamento e acompanhamento da produção ambulatorial do SUS. Órgão: DATASUS.
+- [SIA](https://sia.datasus.gov.br/) - Sistema de Informações Ambulatoriais usado para processamento e acompanhamento da produção ambulatorial do SUS. Órgão: DATASUS.
 - [SIH](http://sihd.datasus.gov.br/) - Sistema de Informações Hospitalares usado para processamento de internações, AIH e produção hospitalar no SUS. Órgão: DATASUS.
-- [Sistemas da Regulação Assistencial e Controle](https://www.gov.br/saude/pt-br/composicao/saes/drac/sistemas) - Relação oficial de sistemas que apoiam planejamento, programação, regulação, controle, avaliação e auditoria no SUS. Órgão: Ministério da Saúde.
+- [Sistemas da Atenção Especializada (SAES/DRAC)](https://www.gov.br/saude/pt-br/composicao/saes/drac/sistemas) - Relação oficial dos sistemas de produção, regulação, controle e avaliação do SUS (SIA, SIH, CIHA, SISREG e outros), com os canais de suporte de cada um. Órgão: Ministério da Saúde.
+- [CID-10](http://www2.datasus.gov.br/cid10/V2008/cid10.htm) - Classificação Internacional de Doenças em uso no Brasil, usada na codificação de diagnósticos em AIH, APAC e guias TISS. Órgão: DATASUS.
+- [Classificação Brasileira de Ocupações (CBO)](https://cbo.mte.gov.br/cbosite/pages/home.jsf) - Classificação usada para identificar o profissional executante e validar a compatibilidade entre ocupação e procedimento no SIGTAP e nas guias TISS. Órgão: Ministério do Trabalho e Emprego.
 
 **[⬆ voltar ao sumário](#-sumário)**
 
@@ -154,6 +136,7 @@ _Governança, privacidade, proteção de dados, integridade e controles aplicáv
 - [LGPD no Ministério da Saúde](https://www.gov.br/saude/pt-br/acesso-a-informacao/lgpd) - Página oficial sobre governança, direitos dos titulares e tratamento de dados pessoais no Ministério da Saúde. Órgão: Ministério da Saúde.
 - [Materiais Educativos e Publicações](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes) - Guias orientativos e publicações oficiais para agentes de tratamento, encarregados e organizações. Órgão: ANPD.
 - [Programa de Integridade](https://www.gov.br/cgu/pt-br/assuntos/integridade-publica) - Referências oficiais sobre integridade pública, governança, riscos e controles. Órgão: Controladoria-Geral da União.
+- [Certificação SBIS de S-RES](https://sbis.org.br/certificacoes/certificacao-software/) - Processo criado em parceria entre SBIS e CFM que avalia qualidade, segurança, privacidade e conformidade de Sistemas de Registro Eletrônico de Saúde, incluindo o suporte legal para eliminação do papel. Órgão: Sociedade Brasileira de Informática em Saúde (SBIS).
 
 **[⬆ voltar ao sumário](#-sumário)**
 
@@ -161,7 +144,7 @@ _Governança, privacidade, proteção de dados, integridade e controles aplicáv
 
 _Boas práticas, normas e referências para proteger sistemas, dados pessoais e dados sensíveis de saúde._
 
-- [Guia de Segurança da Informação para Agentes de Tratamento de Pequeno Porte](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes) - Orientações de segurança da informação voltadas à proteção de dados pessoais. Órgão: ANPD.
+- [Guia Orientativo de Segurança da Informação para Agentes de Tratamento de Pequeno Porte](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte) - Medidas administrativas e técnicas de segurança para proteção de dados pessoais, com checklist de apoio. Órgão: ANPD.
 - [Cartilha de Segurança para Internet](https://cartilha.cert.br/) - Material brasileiro de referência sobre segurança, proteção de dados, senhas, golpes e boas práticas digitais. Órgão: CERT.br.
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/) - Referência internacional sobre riscos críticos de segurança em aplicações web. Órgão: OWASP Foundation.
 - [ISO/IEC 27001](https://www.iso.org/standard/27001) - Norma internacional para sistemas de gestão de segurança da informação. Órgão: ISO.
@@ -177,6 +160,7 @@ _Padrões e organizações relacionados à troca de dados clínicos, administrat
 - [openEHR](https://www.openehr.org/) - Especificação aberta para registros eletrônicos de saúde baseados em arquétipos clínicos. Órgão: openEHR International.
 - [DICOM](https://www.dicomstandard.org/) - Padrão internacional para imagens médicas e informações associadas. Órgão: DICOM Standards Committee.
 - [Rede Nacional de Dados em Saúde (RNDS)](https://www.gov.br/saude/pt-br/composicao/seidigi/rnds) - Estratégia nacional para integração e compartilhamento de informações em saúde no Brasil. Órgão: Ministério da Saúde.
+- [CID-11](https://icd.who.int/browse/latest-release/mms/pt) - Versão em português da 11ª revisão da Classificação Internacional de Doenças, terminologia digital com adoção prevista no Brasil a partir de 2027. Órgão: Organização Mundial da Saúde.
 
 **[⬆ voltar ao sumário](#-sumário)**
 
@@ -207,7 +191,7 @@ _Portais e utilitários públicos para consulta, validação, tabulação e padr
 - [TABNET](https://datasus.saude.gov.br/informacoes-de-saude-tabnet/) - Ferramenta pública para tabulação e consulta de bases de dados de saúde. Órgão: DATASUS.
 - [CNES](https://cnes.datasus.gov.br/) - Ferramenta oficial para consulta de estabelecimentos, equipes, profissionais e serviços de saúde. Órgão: DATASUS.
 - [SIGTAP](http://sigtap.datasus.gov.br/) - Ferramenta oficial para consulta de procedimentos, regras e atributos da tabela SUS. Órgão: DATASUS.
-- [Validador TISS](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss) - Ferramentas e arquivos de apoio para validação e uso do padrão TISS. Órgão: ANS.
+- [Componentes do Padrão TISS](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss/padrao-tiss-historico-das-versoes-dos-componentes-do-padrao-tiss) - Histórico de versões e vigências de cada componente do TISS, incluindo o Componente de Comunicação, cujos schemas XML (XSD) e WSDL servem para gerar e validar as mensagens entre operadoras e prestadores. Órgão: ANS.
 
 **[⬆ voltar ao sumário](#-sumário)**
 
@@ -218,6 +202,7 @@ _Referências para governança, ética, validação e uso responsável de IA em 
 - [Estratégia Brasileira de Inteligência Artificial](https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/transformacaodigital/inteligencia-artificial) - Diretrizes nacionais para desenvolvimento e uso de inteligência artificial no Brasil. Órgão: Ministério da Ciência, Tecnologia e Inovação.
 - [Recomendações sobre Ética da Inteligência Artificial](https://www.unesco.org/en/artificial-intelligence/recommendation-ethics) - Referência internacional para princípios éticos, governança e impacto social de sistemas de IA. Órgão: UNESCO.
 - [WHO Guidance on Artificial Intelligence for Health](https://www.who.int/health-topics/artificial-intelligence) - Orientações internacionais sobre governança, segurança, validação e uso responsável de IA em saúde. Órgão: World Health Organization.
+- [Software como Dispositivo Médico (RDC nº 657/2022)](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2022/software-como-dispositivo-medico-perguntas-e-respostas) - Regra que também alcança softwares com IA quando têm finalidade médica, como apoio a diagnóstico ou cálculo de dose, exigindo regularização na ANVISA. Órgão: ANVISA.
 
 **[⬆ voltar ao sumário](#-sumário)**
 
@@ -250,28 +235,7 @@ Antes de enviar, verifique se a referência:
 - [ ] é relevante para tecnologia em saúde no Brasil;
 - [ ] evita blogs, vídeos e fontes não oficiais quando houver documentação oficial disponível.
 
-### 🏛 Prioridade de fontes
-
-| Ordem | Fonte |
-|:---:|---|
-| 1 | Sites governamentais `.gov.br` |
-| 2 | DATASUS |
-| 3 | ANS |
-| 4 | ANPD |
-| 5 | ANVISA |
-| 6 | Conselhos profissionais |
-| 7 | Organizações internacionais reconhecidas, como HL7, openEHR, DICOM, ISO, WHO e UNESCO |
-
----
-
-## 📌 Próximos passos
-
-- [x] Estrutura no formato de lista awesome, com o conteúdo direto no README
-- [x] Curadoria inicial com fontes oficiais em 14 categorias
-- [ ] Referências dos conselhos profissionais da área da saúde
-- [ ] Estudos de caso
-- [ ] Contexto técnico por tema: o que é, para que serve, como funciona e como se conecta a outros sistemas
-- [ ] Revisão periódica dos links, para acompanhar as mudanças de endereço dos portais oficiais
+O passo a passo completo, as regras de escrita e a verificação automática de links estão no [`docs/CONTRIBUTING.md`](./docs/CONTRIBUTING.md) (em inglês).
 
 ---
 
@@ -279,19 +243,13 @@ Antes de enviar, verifique se a referência:
 
 🟠 **Em estruturação.** A lista já cobre as principais áreas da tecnologia em saúde no Brasil, com referências oficiais e descrições objetivas. O README continua sendo a porta de entrada principal: o conteúdo só será separado em outros arquivos quando isso trouxer ganho real de manutenção e navegação.
 
-As convenções, a missão e a visão do projeto estão em [`sobre o projeto.md`](./sobre%20o%20projeto.md).
-
----
-
-## 📄 Licença
-
-Distribuído sob a licença MIT. Veja o arquivo [`LICENSE`](./LICENSE).
+As convenções, a missão e a visão do projeto estão em [`docs/ABOUT.md`](./docs/ABOUT.md) (em inglês).
 
 ---
 
 ## 👨‍💻 Autor
 
-Organizado por **Luis Fernando Rodrigues Bueno**.
+Organizado por **Luis Fernando Rodrigues Bueno.**
 
 <p>
   <a href="https://instagram.com/luisnanddo">

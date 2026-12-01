@@ -1,0 +1,26 @@
+# lychee configuration, used by the link check in .github/workflows/links.yml.
+# Documentation: https://lychee.cli.rs/guides/config/
+
+# Only check web links. Relative links between repository files and email addresses are skipped.
+scheme = ["https", "http"]
+
+# Government portals are often slow and unstable: retry more and wait longer.
+max_retries = 3
+retry_wait_time = 5
+timeout = 30
+max_concurrency = 8
+
+# Some portals reject clients that do not identify as a browser.
+user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
+
+# 429 = rate limited: the link exists, it just did not answer the bot at that moment.
+# 403 is NOT accepted globally, because it can also mean the page was removed or moved.
+# A site that blocks bots with 403 goes in the exclude list below, with a reason.
+accept = ["200..=299", "429"]
+
+# Regular expressions for links that should not be checked.
+# Every entry needs a comment explaining why.
+exclude = [
+  # Instagram blocks automated checks (author link in the README).
+  '^https?://(www\.)?instagram\.com',
+]
