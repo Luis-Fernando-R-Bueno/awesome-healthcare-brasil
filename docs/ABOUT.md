@@ -33,6 +33,11 @@ awesome-healthcare-brasil/
 │   ├── ABOUT.md           identity, mission, vision and project conventions
 │   └── CONTRIBUTING.md    contribution steps, writing rules and link checking
 └── .github/
+    ├── ISSUE_TEMPLATE/
+    │   ├── nova-referencia.yml       issue form to suggest a reference
+    │   ├── corrigir-referencia.yml   issue form to report a broken link or a wrong description
+    │   └── config.yml                link to the contribution guide on the new issue page
+    ├── pull_request_template.md      checklist shown when opening a pull request
     └── workflows/
         └── links.yml      link check on pushes, pull requests and once a week
 ```
@@ -90,7 +95,7 @@ Be an open reference for developers, students, researchers, IT professionals, ho
 
 ## Conventions
 
-- The list (`README.md`) is written in Brazilian Portuguese. Project documentation in `docs/` is written in English, with English file names.
+- The list (`README.md`) is written in Brazilian Portuguese. Project documentation in `docs/` is written in English, with English file names. The issue forms and the pull request template are in Brazilian Portuguese, because contributors write the list items in Portuguese.
 - Plain Markdown, except for the centered README header (an HTML `<div>`), the centered group headings, the author block and the centered closing line.
 - Consistent headings, with no emojis. The only emojis in the README are the 🩺 at the start of the main title and the heart in the closing line.
 - Each reference is one row in its category's table, in Portuguese, with name and URL, description and publishing body:

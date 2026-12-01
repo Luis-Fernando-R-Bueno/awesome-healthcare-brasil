@@ -13,9 +13,9 @@ Before you start, it helps to know two places:
 
 | You want to... | Do this |
 |---|---|
-| Suggest a reference without editing files | Open an **issue** with the name, the official link, the publishing body, the category and why the reference is useful for healthcare technology in Brazil. |
-| Add a reference yourself | Open a **pull request** following the steps below. |
-| Report a broken link, a new address or a wrong description | Open an **issue** or a **pull request** with the fix and a source that backs it up. |
+| Suggest a reference without editing files | Open an **issue** with the **Sugerir uma referência** form. It asks for the name, the official link, the publishing body, the category and why the reference is useful for healthcare technology in Brazil. |
+| Add a reference yourself | Open a **pull request** following the steps below. The pull request template brings the checklist. |
+| Report a broken link, a new address or a wrong description | Open an **issue** with the **Corrigir uma referência** form, or a **pull request** with the fix and a source that backs it up. |
 
 ## Pull request steps
 

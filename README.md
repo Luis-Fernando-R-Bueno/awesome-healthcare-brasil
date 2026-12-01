@@ -164,6 +164,9 @@ _Projetos não oficiais, mantidos por pessoas ou equipes independentes. Eles nã
 | Referência | Descrição | Órgão |
 | --- | --- | --- |
 | [AuditaAIH](https://audita-aih-sistema-oscp.vercel.app/) | Sistema de auditoria de AIH que confere procedimentos, compatibilidades do SIGTAP e regras do SISAIH01 antes do envio da produção hospitalar. Em desenvolvimento, com faturamento hospitalar completo previsto. Requer login. | Projeto independente |
+| [PySUS](https://github.com/AlertaDengue/PySUS) | Biblioteca em Python para baixar, limpar e analisar os dados abertos do DATASUS, como SIH, SIA, SIM, SINAN e CNES. | Projeto independente |
+| [microdatasus](https://github.com/rfsaldanha/microdatasus) | Pacote em R para baixar e pré-processar os microdados do DATASUS. | Projeto independente |
+| [HAPI FHIR](https://hapifhir.io/) | Implementação open source do padrão FHIR em Java, com servidor e cliente, útil para integrar sistemas à RNDS. | Projeto independente |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -262,6 +265,7 @@ _Sistemas, cadastros, tabelas e consultas oficiais usados no dia a dia do SUS e 
 | [Versões do SIHD](http://sihd.datasus.gov.br/versao/versao.php) | Download das versões do SISAIH01, usado pelos hospitais para registrar as AIH, e do SIHD. | DATASUS |
 | [Manuais do SIH](http://sihd.datasus.gov.br/documentos/documentos_sihd2.php) | Manuais técnicos operacionais do Sistema de Informações Hospitalares, com regras de preenchimento e processamento da AIH. | DATASUS |
 | [CID-10](http://www2.datasus.gov.br/cid10/V2008/cid10.htm) | Classificação usada para informar o diagnóstico principal e os secundários na AIH e na APAC. | DATASUS |
+| [Ressarcimento ao SUS](https://www.gov.br/ans/pt-br/acesso-a-informacao/perfil-do-setor/dados-e-indicadores-do-setor/dados-e-publicacoes-do-ressarcimento-ao-sus) | Dados da cobrança às operadoras pelas internações e procedimentos de beneficiários de planos feitos no SUS, identificados a partir da AIH e da APAC. | ANS |
 | [CIHA](http://ciha.datasus.gov.br/) | Comunicação de Informação Hospitalar e Ambulatorial, que registra atendimentos não financiados pelo SUS. | DATASUS |
 | [Sistemas da Atenção Especializada (SAES/DRAC)](https://www.gov.br/saude/pt-br/composicao/saes/drac/sistemas) | Relação oficial dos sistemas de produção, regulação, controle e avaliação do SUS (SIA, SIH, CIHA, SISREG e outros), com os canais de suporte de cada um. | Ministério da Saúde |
 
@@ -292,6 +296,7 @@ _Sistemas, cadastros, tabelas e consultas oficiais usados no dia a dia do SUS e 
 | [RN nº 501/2022 (Padrão TISS)](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2022/res0501_01_04_2022.html) | Resolução normativa que estabelece o Padrão TISS obrigatório para troca de informações entre operadoras, prestadores e a ANS. | ANS |
 | [Rol de Procedimentos e Eventos em Saúde](https://www.gov.br/ans/pt-br/acesso-a-informacao/participacao-da-sociedade/atualizacao-do-rol-de-procedimentos) | Lista de procedimentos de cobertura obrigatória pelos planos de saúde conforme regras da ANS. | ANS |
 | [Consultar Dados e Planos da Operadora](https://www.gov.br/ans/pt-br/assuntos/contratacao-e-troca-de-plano/consultar-dados-e-planos-da-operadora) | Consulta do registro, da situação e dos planos das operadoras na ANS, útil para validar cadastros de convênios. | ANS |
+| [Ressarcimento ao SUS](https://www.gov.br/ans/pt-br/acesso-a-informacao/perfil-do-setor/dados-e-indicadores-do-setor/dados-e-publicacoes-do-ressarcimento-ao-sus) | Boletins e dados oficiais da cobrança que a ANS faz às operadoras pelos atendimentos de beneficiários de planos de saúde realizados no SUS. | ANS |
 | [Lei dos Planos de Saúde](https://www.planalto.gov.br/ccivil_03/leis/l9656.htm) | Marco legal dos planos e seguros privados de assistência à saúde. | Presidência da República |
 
 **[↑ Voltar ao índice](#índice)**

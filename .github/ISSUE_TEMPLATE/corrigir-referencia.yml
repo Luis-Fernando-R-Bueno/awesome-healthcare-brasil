@@ -1,0 +1,47 @@
+name: Corrigir uma referência
+description: Avise sobre um link quebrado, um novo endereço ou uma descrição errada.
+title: "Correção: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar a manter a lista atualizada! Os portais oficiais mudam de endereço com frequência, e cada aviso conta.
+
+  - type: input
+    id: referencia
+    attributes:
+      label: Referência
+      description: O nome da referência como aparece no README.
+      placeholder: "Ex.: SIGTAP"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: problema
+    attributes:
+      label: Qual é o problema?
+      options:
+        - Link quebrado
+        - A página mudou de endereço
+        - Descrição errada ou desatualizada
+        - Órgão errado
+        - Está na categoria errada
+        - A referência foi descontinuada
+        - Outro
+    validations:
+      required: true
+
+  - type: textarea
+    id: detalhes
+    attributes:
+      label: Detalhes e correção sugerida
+      description: Se a página mudou, informe o novo endereço. Se a descrição está errada, sugira o texto correto.
+    validations:
+      required: true
+
+  - type: input
+    id: fonte
+    attributes:
+      label: Fonte que confirma a correção
+      description: Um link oficial que comprove a mudança, quando houver.
+      placeholder: "https://"

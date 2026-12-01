@@ -1,0 +1,93 @@
+name: Sugerir uma referência
+description: Sugira uma página, ferramenta, norma ou padrão para entrar na lista.
+title: "Nova referência: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por sugerir! Antes de enviar, veja se a referência já não está no [README](https://github.com/Luis-Fernando-R-Bueno/awesome-healthcare-brasil#índice) e confira as regras em [`docs/CONTRIBUTING.md`](https://github.com/Luis-Fernando-R-Bueno/awesome-healthcare-brasil/blob/main/docs/CONTRIBUTING.md).
+
+  - type: input
+    id: nome
+    attributes:
+      label: Nome da referência
+      description: Use o nome oficial. Se houver sigla, coloque entre parênteses.
+      placeholder: "Ex.: Cadastro Nacional de Estabelecimentos de Saúde (CNES)"
+    validations:
+      required: true
+
+  - type: input
+    id: link
+    attributes:
+      label: Link oficial
+      description: A página mais específica sobre o assunto, de preferência sem login e sem ser um PDF com data ou versão no nome.
+      placeholder: "https://"
+    validations:
+      required: true
+
+  - type: input
+    id: orgao
+    attributes:
+      label: Órgão que publica
+      description: Sigla quando o órgão é conhecido por ela (ANS, ANPD, CFM). Para projetos não oficiais, use "Projeto independente".
+      placeholder: "Ex.: DATASUS"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: categoria
+    attributes:
+      label: Categoria
+      description: Onde a referência deve entrar. Se couber em mais de uma, escolha a principal e cite as outras abaixo.
+      options:
+        - "LGPD e Privacidade › Guias de Proteção de Dados"
+        - "LGPD e Privacidade › Leis e Regulamentos de Proteção de Dados"
+        - "Desenvolvimento de Software › APIs e Integrações"
+        - "Desenvolvimento de Software › Assinatura e Certificação Digital"
+        - "Desenvolvimento de Software › Desenvolvimento Seguro e Acessível"
+        - "Desenvolvimento de Software › Padrões de Interoperabilidade"
+        - "Desenvolvimento de Software › Projetos da Comunidade"
+        - "Desenvolvimento de Software › Regulação de Software em Saúde"
+        - "Desenvolvimento de Software › Terminologias e Classificações"
+        - "Páginas e Ferramentas Oficiais › Atenção Primária, Regulação e Vigilância"
+        - "Páginas e Ferramentas Oficiais › Cadastros Nacionais"
+        - "Páginas e Ferramentas Oficiais › Dados Abertos e Painéis"
+        - "Páginas e Ferramentas Oficiais › Faturamento do SUS"
+        - "Páginas e Ferramentas Oficiais › Medicamentos e Assistência Farmacêutica"
+        - "Páginas e Ferramentas Oficiais › Saúde Suplementar"
+        - "Referências de Apoio › Compliance e Transparência"
+        - "Referências de Apoio › Financeiro"
+        - "Referências de Apoio › Inteligência Artificial"
+        - "Referências de Apoio › Legislação em Saúde"
+        - "Referências de Apoio › Órgãos Oficiais"
+        - "Referências de Apoio › Pesquisa"
+        - "Referências de Apoio › Segurança da Informação"
+        - "Não sei / nova categoria"
+    validations:
+      required: true
+
+  - type: textarea
+    id: descricao
+    attributes:
+      label: Descrição sugerida
+      description: Uma frase objetiva, em português, dizendo o que é e para que serve. Sem opinião e sem linguagem promocional.
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Por que é útil para tecnologia em saúde no Brasil?
+      description: Conte como a referência ajuda quem trabalha com LGPD, desenvolvimento de software ou com as ferramentas oficiais. Cite outras categorias onde ela também caberia, se for o caso.
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: A referência ainda não está na lista.
+          required: true
+        - label: O link é a fonte oficial ou, para projetos da comunidade, a página pública do projeto.
+          required: true
+        - label: O link abre normalmente no navegador.
+          required: true

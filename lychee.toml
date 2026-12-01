@@ -28,6 +28,8 @@ exclude = [
   '^https?://lilacs\.bvsalud\.org',
   '^https?://(www\.)?ibge\.gov\.br',
   '^https?://(www\.)?iso\.org',
+  # UNESCO resets connections from automated clients (every attempt fails), but opens in a browser.
+  '^https?://(www\.)?unesco\.org',
   # SIH (DATASUS) is unstable: it often refuses connections, then comes back.
   '^https?://sihd\.datasus\.gov\.br',
 ]
