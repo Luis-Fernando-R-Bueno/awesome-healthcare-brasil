@@ -33,7 +33,7 @@ awesome-healthcare-brasil/
 
 The layout is based on [awesome-repos](https://github.com/pawelborkar/awesome-repos). `README.md` follows this order (section names as they appear in the README):
 
-1. Header: a centered block with the title, an italic tagline, a line of links (index, how to contribute, about), the badges and the banner illustration (`assets/banner.svg`).
+1. Header: a centered block with the title (starting with 🩺), an italic tagline, a row of tag-style links (index, how to contribute, about), the badges and the banner illustration (`assets/banner.svg`).
 2. Índice (index): a bulleted list linking to every category, in alphabetical order.
 3. The categories, as level-3 headings in alphabetical order. Each one has a table with the columns Referência, Descrição and Órgão, followed by a link back to the index.
 4. Como contribuir: the row format, the submission checklist and a link to [`CONTRIBUTING.md`](./CONTRIBUTING.md).
@@ -72,7 +72,7 @@ Be an open reference for developers, students, researchers, IT professionals, ho
 
 - The list (`README.md`) is written in Brazilian Portuguese. Project documentation in `docs/` is written in English, with English file names.
 - Plain Markdown, except for the centered README header (an HTML `<div>`), the author block and the centered closing line.
-- Consistent headings, with no emojis. The only emoji in the README is the heart in the closing line.
+- Consistent headings, with no emojis. The only emojis in the README are the 🩺 at the start of the main title and the heart in the closing line.
 - Each reference is one row in its category's table, in Portuguese, with name and URL, description and publishing body:
 
 ```markdown

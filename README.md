@@ -1,10 +1,12 @@
 <div align="center">
 
-# Awesome Healthcare Brasil
+# 🩺 Awesome Healthcare Brasil
 
 _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficiais, SUS, saúde suplementar, faturamento, LGPD, segurança, interoperabilidade e IA, com fontes oficiais e uma descrição objetiva de cada referência._
 
-[Ver o índice](#índice) · [Como contribuir](#como-contribuir) · [Sobre o projeto](docs/ABOUT.md)
+[![Ver o índice](https://img.shields.io/badge/Ver%20o%20%C3%ADndice-14b8a6?style=for-the-badge&logo=bookstack&logoColor=111111)](#índice)
+[![Como contribuir](https://img.shields.io/badge/Como%20contribuir-111111?style=for-the-badge&logo=github&logoColor=white)](#como-contribuir)
+[![Sobre o projeto](https://img.shields.io/badge/Sobre%20o%20projeto-38bdf8?style=for-the-badge&logo=readthedocs&logoColor=111111)](docs/ABOUT.md)
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ![Status: em estruturação](https://img.shields.io/badge/status-em%20estrutura%C3%A7%C3%A3o-f59e0b?style=for-the-badge&labelColor=111111)

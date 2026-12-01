@@ -63,7 +63,7 @@ This is allowed, and intentional. Use the same name and the same link, but write
 
 ### New category
 
-Open an issue first to discuss the proposal. A new category is added at the same time to `README.md` (as a level-3 section with its own table and as an entry in the Índice, both in alphabetical order) and to the category list in [`ABOUT.md`](./ABOUT.md). Headings have no emojis.
+Open an issue first to discuss the proposal. A new category is added at the same time to `README.md` (as a level-3 section with its own table and as an entry in the Índice, both in alphabetical order) and to the category list in [`ABOUT.md`](./ABOUT.md). Category headings have no emojis.
 
 ## What is not accepted
 
