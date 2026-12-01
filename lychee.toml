@@ -32,4 +32,19 @@ exclude = [
   '^https?://(www\.)?unesco\.org',
   # SIH (DATASUS) is unstable: it often refuses connections, then comes back.
   '^https?://sihd\.datasus\.gov\.br',
+  # SI-PNI (DATASUS) is unstable: it often times out, then comes back.
+  '^https?://sipni\.datasus\.gov\.br',
+  # These sites answer 403 to the GitHub Actions servers (outside Brazil), but return 200 from Brazil
+  # and open normally in a browser. Confirmed in issue #3 (December 2026).
+  '^https?://bvsms\.saude\.gov\.br',
+  '^https?://consultas\.anvisa\.gov\.br',
+  '^https?://notifica\.saude\.gov\.br',
+  '^https?://servicos-datasus\.saude\.gov\.br',
+  '^https?://sisregiii\.saude\.gov\.br',
+  '^https?://(www\.)?periodicos\.capes\.gov\.br',
+  '^https?://(www\.)?cfess\.org\.br',
+  # CBO (Ministry of Labor) fails the TLS handshake from the GitHub Actions servers, but opens in a browser.
+  '^https?://cbo\.mte\.gov\.br',
+  # CONFEF uses an anti-bot challenge that needs cookies: without them it redirects in a loop.
+  '^https?://(www\.)?confef\.org\.br',
 ]
