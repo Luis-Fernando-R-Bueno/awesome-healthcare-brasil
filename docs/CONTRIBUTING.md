@@ -60,17 +60,19 @@ A GitHub Action ([`.github/workflows/links.yml`](../.github/workflows/links.yml)
 
 | When it runs | What happens if a link is broken |
 |---|---|
-| On pull requests and pushes to `main` that change `.md` files | The check fails and the report appears in the run summary. |
+| On pull requests and pushes to `main` that change `.md` files, `lychee.toml` or the workflow | The check fails and the report appears in the run summary (you need to be signed in to GitHub to see it). |
 | Every Monday at 06:00 Brasília time | It opens an issue labeled `broken-links`, or updates the one already open. |
 | Manually, from the **Actions** tab | Same behavior as the weekly run. |
 
 ### When the link works but the check fails
 
-Some portals block bots or do not respond to servers outside Brazil. If the link opens fine in your browser:
+Some portals block bots, do not respond to servers outside Brazil, or are unstable (they refuse connections for a while and then come back). If the link opens fine in your browser:
 
 1. Add a regular expression for the address to the `exclude` list in [`lychee.toml`](../lychee.toml).
 2. Write a comment above it explaining why the site was excluded.
 3. Exclude only what is needed (the domain or the page), never a broad pattern.
+
+Excluded addresses are no longer checked automatically. When you edit a reference that points to one of them, open the link in your browser to confirm it still works.
 
 ### Running the check locally
 

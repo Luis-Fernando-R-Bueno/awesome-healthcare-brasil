@@ -16,7 +16,7 @@ The main content lives directly in the root `README.md`, following the format of
 
 ```text
 awesome-healthcare-brasil/
-├── README.md              the list: introduction, table of contents, categories, how to contribute and project status
+├── README.md              the list: header, index, categories, how to contribute, project status and author
 ├── LICENSE                MIT license
 ├── lychee.toml            configuration for the automatic link check
 ├── assets/
@@ -26,7 +26,7 @@ awesome-healthcare-brasil/
 │   └── CONTRIBUTING.md    contribution steps, writing rules and link checking
 └── .github/
     └── workflows/
-        └── links.yml      link check on every pull request and once a week
+        └── links.yml      link check on pushes, pull requests and once a week
 ```
 
 ## README Layout
