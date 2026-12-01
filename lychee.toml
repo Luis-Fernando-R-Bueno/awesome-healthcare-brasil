@@ -25,6 +25,7 @@ exclude = [
   '^https?://(www\.)?instagram\.com',
   # These sites answer bots with 403 or a "one moment" challenge page, but open normally in a browser.
   '^https?://(www\.)?bvsalud\.org',
+  '^https?://lilacs\.bvsalud\.org',
   '^https?://(www\.)?ibge\.gov\.br',
   '^https?://(www\.)?iso\.org',
   # SIH (DATASUS) is unstable: it often refuses connections, then comes back.

@@ -48,6 +48,7 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Resolução CD/ANPD nº 18/2024](https://bibliotecadigital.mj.gov.br/handle/1/13151) | Regulamento sobre a atuação do encarregado pelo tratamento de dados pessoais, com regras de indicação, atribuições e conflito de interesse. | ANPD |
 | [Lei de Acesso à Informação (Lei nº 12.527/2011)](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm) | Lei que regula o acesso a informações públicas, base da transparência e dos dados abertos do SUS. | Presidência da República |
 | [Portal da Transparência: Saúde](https://portaldatransparencia.gov.br/funcoes/10-saude) | Despesas do governo federal na função saúde, úteis para auditoria e controle. | CGU |
+| [Lei Anticorrupção (Lei nº 12.846/2013)](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm) | Lei sobre a responsabilização de empresas por atos contra a administração pública, base dos programas de integridade de hospitais, operadoras e fornecedores do SUS. | Presidência da República |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -77,6 +78,8 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Integração com o e-SUS APS (LEDI APS)](https://integracao.esusaps.bridge.ufsc.tech/) | Especificação para sistemas próprios enviarem dados da Atenção Primária ao e-SUS APS e ao SISAB. | Ministério da Saúde |
 | [Roteiro de Integração do Login Único](https://acesso.gov.br/roteiro-tecnico/) | Documentação para autenticar cidadãos com a conta gov.br em aplicações de saúde. | Governo Federal |
 | [Cadastro Nacional de Usuários do SUS (CADSUS)](https://www.gov.br/conecta/catalogo/apis/cadsus-cadastro-de-usuarios-do-sus) | Web service para consultar o cadastro do cidadão e o número do Cartão Nacional de Saúde a partir de sistemas próprios. | Ministério da Saúde |
+| [API de Assinatura Eletrônica gov.br](https://manual-integracao-assinatura-eletronica.servicos.gov.br/) | Roteiro de integração para que sistemas próprios assinem documentos com a assinatura avançada da conta gov.br. | Governo Federal |
+| [SMART App Launch](https://hl7.org/fhir/smart-app-launch/) | Especificação para autorizar e abrir aplicativos integrados a servidores FHIR, com OAuth 2.0 e OpenID Connect. | HL7 International |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -94,6 +97,7 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Documentos do SIA](https://sia.datasus.gov.br/documentos/documentos.php) | Manuais, notas técnicas e cronogramas do Sistema de Informações Ambulatoriais, incluindo a operação do BPA e da APAC. | DATASUS |
 | [Preços de Medicamentos (CMED)](https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos) | Listas de preços máximos de medicamentos definidas pela Câmara de Regulação do Mercado de Medicamentos, referência para cobrança. | ANVISA |
 | [CIHA](http://ciha.datasus.gov.br/) | Comunicação de Informação Hospitalar e Ambulatorial, que registra atendimentos não financiados pelo SUS. | DATASUS |
+| [Classificação Brasileira Hierarquizada de Procedimentos Médicos (CBHPM)](https://amb.org.br/cbhpm/) | Classificação de procedimentos médicos com códigos e portes, usada como referência de valoração na saúde suplementar. | AMB |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -108,6 +112,10 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Portal de Dados Abertos do SUS](https://dadosabertos.saude.gov.br/) | Portal de dados abertos do Ministério da Saúde (antigo OpenDATASUS), com conjuntos de dados de sistemas do SUS para download. | Ministério da Saúde |
 | [Validar](https://validar.iti.gov.br/) | Validador oficial de assinaturas digitais, útil para conferir receitas e documentos de saúde assinados eletronicamente. | ITI |
 | [Portal Brasileiro de Dados Abertos](https://dados.gov.br/) | Catálogo federal de dados abertos, com bases de saúde publicadas por diversos órgãos. | Governo Federal |
+| [Transferência de Arquivos do DATASUS](https://datasus.saude.gov.br/transferencia-de-arquivos/) | Download dos arquivos de microdados dos sistemas do SUS e de programas como o TabWin. | DATASUS |
+| [Consultas ANVISA](https://consultas.anvisa.gov.br/) | Consulta pública de produtos regularizados, como medicamentos e dispositivos médicos, de empresas e de bulas, útil para validar cadastros. | ANVISA |
+| [Busca por Médicos](https://portal.cfm.org.br/busca-medicos/) | Consulta pública do registro dos médicos nos Conselhos Regionais, útil para conferir o CRM e a situação do profissional. | CFM |
+| [Prescrição Eletrônica CFM](https://prescricaoeletronica.cfm.org.br/) | Plataforma do CFM para emitir prescrições médicas eletrônicas assinadas com certificado digital. | CFM |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -118,6 +126,8 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Fundo Nacional de Saúde](https://portalfns.saude.gov.br/) | Portal de informações sobre transferências, financiamento e execução orçamentária de recursos federais da saúde. | Ministério da Saúde |
 | [SIOPS](https://www.gov.br/saude/pt-br/acesso-a-informacao/siops) | Sistema de Informações sobre Orçamentos Públicos em Saúde. | Ministério da Saúde |
 | [Conta-Satélite de Saúde](https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais/9056-conta-satelite-de-saude.html) | Estatísticas oficiais sobre produção, consumo e financiamento de bens e serviços de saúde no Brasil. | IBGE |
+| [Lei Complementar nº 141/2012](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm) | Define os valores mínimos que União, estados e municípios devem aplicar em ações e serviços públicos de saúde e as regras de fiscalização desses gastos. | Presidência da República |
+| [Banco de Preços em Saúde (BPS)](https://www.gov.br/saude/pt-br/acesso-a-informacao/banco-de-precos) | Sistema que registra compras públicas e privadas de medicamentos e produtos para a saúde, com painel para comparar preços. | Ministério da Saúde |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -144,6 +154,9 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Plano Brasileiro de Inteligência Artificial (PBIA)](https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/transformacaodigital/plano-brasileiro-de-inteligencia-artificial) | Plano nacional de IA para 2024-2028, com ações em infraestrutura, formação, serviços públicos e inovação. | Ministério da Ciência, Tecnologia e Inovação |
 | [PL nº 2.338/2023](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262) | Projeto de lei do marco regulatório da inteligência artificial no Brasil. A página mostra a tramitação atualizada. | Câmara dos Deputados |
 | [Ethics and Governance of Artificial Intelligence for Health](https://www.who.int/publications/i/item/9789240029200) | Documento com princípios éticos e recomendações de governança para o uso de IA em saúde. | OMS |
+| [Regulatory Considerations on Artificial Intelligence for Health](https://www.who.int/publications/i/item/9789240078871) | Considerações regulatórias para sistemas de IA em saúde, como documentação, transparência, validação e qualidade dos dados. | OMS |
+| [Guidance on Large Multi-Modal Models](https://www.who.int/publications/i/item/9789240084759) | Orientações de ética e governança para o uso de modelos multimodais de grande porte (IA generativa) em saúde. | OMS |
+| [Princípios de IA da OCDE](https://oecd.ai/en/ai-principles) | Princípios para uma IA confiável, aos quais o Brasil aderiu, referência para políticas e regulações de IA. | OCDE |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -163,6 +176,8 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [SNOMED CT](https://www.snomed.org/) | Terminologia clínica internacional para representar diagnósticos, achados e procedimentos em registros eletrônicos. | SNOMED International |
 | [LOINC](https://loinc.org/) | Padrão internacional de códigos para exames laboratoriais e observações clínicas. | Regenstrief Institute |
 | [IHE](https://www.ihe.net/) | Perfis de integração que mostram como combinar padrões como HL7 e DICOM em fluxos clínicos reais. | IHE International |
+| [International Patient Summary (IPS)](https://hl7.org/fhir/uv/ips/) | Guia de implementação FHIR para o resumo clínico do paciente, pensado para troca entre sistemas e países. | HL7 International |
+| [Denominações Comuns Brasileiras (DCB)](https://www.gov.br/anvisa/pt-br/assuntos/farmacopeia/dcb) | Nomes oficiais dos princípios ativos no Brasil, base para identificar medicamentos em prescrições e sistemas de dispensação. | ANVISA |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -186,6 +201,10 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Resolução CFM nº 1.638/2002](https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2002/1638) | Define o prontuário médico e torna obrigatória a Comissão de Revisão de Prontuários nas instituições de saúde. | CFM |
 | [Dispositivos Médicos (RDC nº 751/2022)](https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/produtos-para-a-saude/manuais/perguntas-respostas-rdc-751-de-2022) | Perguntas e respostas oficiais sobre a RDC nº 751/2022, que trata de classificação de risco, regimes de notificação e registro e rotulagem de dispositivos médicos. | ANVISA |
 | [Lei do Governo Digital (Lei nº 14.129/2021)](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm) | Lei com princípios, regras e instrumentos para o Governo Digital e o aumento da eficiência pública. | Presidência da República |
+| [Resolução CFM nº 1.821/2007](https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2007/1821) | Normas técnicas para digitalização e uso de sistemas informatizados na guarda do prontuário, que autorizam a eliminação do papel e dão base à certificação de S-RES. | CFM |
+| [Código de Ética Médica (Resolução CFM nº 2.217/2018)](https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2018/2217) | Regras de conduta médica, incluindo o sigilo profissional e o acesso ao prontuário. | CFM |
+| [Política Nacional de Informação e Informática em Saúde (PNIIS)](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2021/prt1768_02_08_2021.html) | Portaria GM/MS nº 1.768/2021, que define princípios e diretrizes para a informação e a informática em saúde no SUS. | Ministério da Saúde |
+| [Portaria SVS/MS nº 344/1998](https://bvsms.saude.gov.br/bvs/saudelegis/svs/1998/prt0344_12_05_1998_rep.html) | Regulamento técnico sobre substâncias e medicamentos sujeitos a controle especial, com regras de receituário que afetam sistemas de prescrição e dispensação. | Ministério da Saúde |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -217,6 +236,7 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [Conselho Nacional de Secretários de Saúde (CONASS)](https://www.conass.org.br/) | Entidade que representa os secretários estaduais de saúde na gestão do SUS. | CONASS |
 | [Conselho Nacional de Secretarias Municipais de Saúde (CONASEMS)](https://portal.conasems.org.br/) | Entidade que representa os secretários municipais de saúde na gestão do SUS. | CONASEMS |
 | [Fundação Oswaldo Cruz (Fiocruz)](https://fiocruz.br/) | Instituição de pesquisa e desenvolvimento em saúde pública vinculada ao Ministério da Saúde. | Fiocruz |
+| [Comissão Nacional de Incorporação de Tecnologias no SUS (CONITEC)](https://www.gov.br/conitec/pt-br) | Comissão que assessora o Ministério da Saúde na incorporação, exclusão ou alteração de tecnologias em saúde no SUS e na elaboração de protocolos clínicos. | Ministério da Saúde |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -225,12 +245,16 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | Referência | Descrição | Órgão |
 | --- | --- | --- |
 | [Plataforma Brasil](https://plataformabrasil.saude.gov.br/) | Base nacional para registro e acompanhamento de pesquisas envolvendo seres humanos. | Ministério da Saúde |
-| [Comissão Nacional de Ética em Pesquisa (CONEP)](https://conselho.saude.gov.br/comissoes-cns/conep/) | Instância nacional responsável por normas e acompanhamento ético de pesquisas envolvendo seres humanos. | CNS |
+| [Instância Nacional de Ética em Pesquisa (Inaep)](https://www.gov.br/saude/pt-br/composicao/orgaos-colegiados/inaep) | Instância criada pela Lei nº 14.874/2024 e regulamentada pelo Decreto nº 12.651/2025, que coordena o Sistema Nacional de Ética em Pesquisa com Seres Humanos e sucede o sistema CEP/Conep. | Ministério da Saúde |
 | [Biblioteca Virtual em Saúde (BVS)](https://bvsalud.org/) | Portal de informação científica e técnica em saúde para acesso a bases bibliográficas e publicações. | BIREME/OPAS/OMS |
-| [Resolução CNS nº 466/2012](https://bvsms.saude.gov.br/bvs/saudelegis/cns/2013/res0466_12_12_2012.html) | Diretrizes e normas regulamentadoras de pesquisas envolvendo seres humanos no Brasil. | CNS |
+| [Resolução CNS nº 466/2012](https://bvsms.saude.gov.br/bvs/saudelegis/cns/2013/res0466_12_12_2012.html) | Diretrizes e normas regulamentadoras de pesquisas envolvendo seres humanos, que seguem válidas no que não contrariarem a Lei nº 14.874/2024 até a publicação de novas normas pela Inaep. | CNS |
 | [Registro Brasileiro de Ensaios Clínicos (ReBEC)](https://ensaiosclinicos.gov.br/) | Plataforma oficial de acesso aberto para registro de ensaios clínicos realizados no Brasil. | Fiocruz |
 | [SciELO Brasil](https://www.scielo.br/) | Biblioteca eletrônica de periódicos científicos brasileiros em acesso aberto. | SciELO |
 | [Portal de Periódicos CAPES](https://www.periodicos.capes.gov.br/) | Acesso a periódicos e bases científicas para instituições de ensino e pesquisa. | CAPES |
+| [Lei da Pesquisa com Seres Humanos (Lei nº 14.874/2024)](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14874.htm) | Lei com princípios, diretrizes e regras para pesquisas com seres humanos, que cria o Sistema Nacional de Ética em Pesquisa com Seres Humanos. | Presidência da República |
+| [LILACS](https://lilacs.bvsalud.org/) | Base bibliográfica da literatura científica e técnica em saúde da América Latina e do Caribe. | BIREME/OPAS/OMS |
+| [PubMed](https://pubmed.ncbi.nlm.nih.gov/) | Base internacional para busca na literatura biomédica, incluindo o MEDLINE. | NLM |
+| [TIC Saúde](https://cetic.br/pt/pesquisa/saude/) | Pesquisa periódica sobre a adoção de tecnologias de informação e comunicação em estabelecimentos de saúde e entre profissionais no Brasil. | Cetic.br |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -247,6 +271,9 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [ISO/IEC 27701](https://www.iso.org/standard/27701) | Norma internacional para sistemas de gestão da privacidade da informação. | ISO |
 | [CTIR Gov](https://www.gov.br/ctir/pt-br) | Centro de prevenção, tratamento e resposta a incidentes cibernéticos do governo federal, com alertas e recomendações. | GSI/PR |
 | [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) | Framework internacional para gestão de riscos de cibersegurança. | NIST |
+| [Política Nacional de Cibersegurança (Decreto nº 11.856/2023)](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/D11856.htm) | Institui a PNCiber e o Comitê Nacional de Cibersegurança, com princípios e objetivos para a segurança cibernética no país. | Presidência da República |
+| [ISO/IEC 27002](https://www.iso.org/standard/75652.html) | Norma internacional com o catálogo de controles de segurança da informação usado junto com a ISO/IEC 27001. | ISO |
+| [CIS Controls](https://www.cisecurity.org/controls) | Conjunto priorizado de controles de segurança cibernética, útil como checklist técnico para equipes de TI. | CIS |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -267,6 +294,8 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 | [SIM](https://www.gov.br/saude/pt-br/composicao/svsa/sistemas-de-informacao/sim) | Sistema de Informações sobre Mortalidade, alimentado pela Declaração de Óbito. | Ministério da Saúde |
 | [SINASC](https://www.gov.br/saude/pt-br/composicao/svsa/sistemas-de-informacao/sinasc) | Sistema de Informações sobre Nascidos Vivos, alimentado pela Declaração de Nascido Vivo. | Ministério da Saúde |
 | [SISREG](https://sisregiii.saude.gov.br/) | Sistema de regulação para gerenciar a oferta de consultas, exames e leitos no SUS. | Ministério da Saúde |
+| [Relação Nacional de Medicamentos Essenciais (Rename)](https://www.gov.br/saude/pt-br/composicao/sectics/rename) | Lista oficial dos medicamentos oferecidos pelo SUS, organizada por componentes da assistência farmacêutica. | Ministério da Saúde |
+| [Protocolos Clínicos e Diretrizes Terapêuticas (PCDT)](https://www.gov.br/conitec/pt-br/assuntos/avaliacao-de-tecnologias-em-saude/protocolos-clinicos-e-diretrizes-terapeuticas) | Documentos oficiais com critérios de diagnóstico, tratamento e acompanhamento de doenças no SUS, referência para sistemas de apoio à decisão e de dispensação. | Ministério da Saúde |
 
 **[↑ Voltar ao índice](#índice)**
 
