@@ -72,7 +72,7 @@ Groups and category names are listed exactly as they appear in the README. Group
    - Cadastros Nacionais
    - Dados Abertos e Painéis
    - Faturamento do SUS
-   - Fontes Estaduais e Municipais (added to the README with its first source)
+   - Fontes Estaduais e Municipais
    - Medicamentos e Assistência Farmacêutica
    - Saúde Suplementar
 4. **Referências de Apoio**

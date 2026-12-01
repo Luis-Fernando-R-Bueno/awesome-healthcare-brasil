@@ -41,7 +41,8 @@ Each reference is one row in its category's table, in Portuguese. The columns ar
   - the acronym, when the body is known by it, such as `ANS`, `ANPD`, `CFM`, `CGU`, `CNS` (Conselho Nacional de Saúde) or `OMS`;
   - the full name for ministries, the Presidency and bodies without a well-known acronym, such as `Ministério da Saúde`, `Presidência da República` or `Secretaria de Governo Digital`;
   - when two bodies publish together, both separated by a slash with no spaces, as in `BIREME/OPAS/OMS`;
-  - for state and municipal bodies, the acronym followed by the state or the city and state, as in `SES-SP` (Secretaria de Estado da Saúde de São Paulo) or `SMS São Paulo-SP` (Secretaria Municipal da Saúde de São Paulo).
+  - for state and municipal bodies, the acronym followed by the state or the city and state, as in `SES-SP` (Secretaria de Estado da Saúde de São Paulo) or `SMS São Paulo-SP` (Secretaria Municipal da Saúde de São Paulo);
+  - for state and municipal laws and decrees, the government that issues them, as in `Governo do Estado de São Paulo` or `Prefeitura de São Paulo-SP`, the same way federal laws use `Presidência da República`.
 - **No pipes:** do not use the `|` character inside a cell, because it breaks the table.
 
 ### Where to link
@@ -81,7 +82,7 @@ Useful non-official projects, such as tools and libraries built by independent d
 
 ### State and municipal sources
 
-Official sources from states and cities are accepted, such as systems, portals, norms and tables published by state (SES) and municipal (SMS) health departments. They go only in the **Fontes Estaduais e Municipais** category, under **Páginas e Ferramentas Oficiais**, so that the national categories stay valid for the whole country. The category is added to the README (as a section and as an entry in the Índice) together with its first source.
+Official sources from states and cities are accepted, such as systems, portals, norms and tables published by state (SES) and municipal (SMS) health departments. They go only in the **Fontes Estaduais e Municipais** category, under **Páginas e Ferramentas Oficiais**, so that the national categories stay valid for the whole country. For state laws and decrees, link to the official legislation portal of the state, such as the São Paulo Legislative Assembly repository (`al.sp.gov.br/repositorio/legislacao`).
 
 A state or municipal source must:
 

@@ -36,6 +36,7 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: LGPD, desenvolvimento
     -   [Cadastros Nacionais](#cadastros-nacionais)
     -   [Dados Abertos e Painéis](#dados-abertos-e-painéis)
     -   [Faturamento do SUS](#faturamento-do-sus)
+    -   [Fontes Estaduais e Municipais](#fontes-estaduais-e-municipais)
     -   [Medicamentos e Assistência Farmacêutica](#medicamentos-e-assistência-farmacêutica)
     -   [Saúde Suplementar](#saúde-suplementar)
 -   [Referências de Apoio](#referências-de-apoio)
@@ -273,6 +274,19 @@ _Sistemas, cadastros, tabelas e consultas oficiais usados no dia a dia do SUS e 
 | [Ressarcimento ao SUS](https://www.gov.br/ans/pt-br/acesso-a-informacao/perfil-do-setor/dados-e-indicadores-do-setor/dados-e-publicacoes-do-ressarcimento-ao-sus) | Dados da cobrança às operadoras pelas internações e procedimentos de beneficiários de planos feitos no SUS, identificados a partir da AIH e da APAC. | ANS |
 | [CIHA](http://ciha.datasus.gov.br/) | Comunicação de Informação Hospitalar e Ambulatorial, que registra atendimentos não financiados pelo SUS. | DATASUS |
 | [Sistemas da Atenção Especializada (SAES/DRAC)](https://www.gov.br/saude/pt-br/composicao/saes/drac/sistemas) | Relação oficial dos sistemas de produção, regulação, controle e avaliação do SUS (SIA, SIH, CIHA, SISREG e outros), com os canais de suporte de cada um. | Ministério da Saúde |
+
+**[↑ Voltar ao índice](#índice)**
+
+### Fontes Estaduais e Municipais
+
+_Fontes oficiais de estados e municípios, ordenadas por UF. Valem apenas onde indicado e complementam as fontes nacionais._
+
+| Referência | Descrição | Órgão |
+| --- | --- | --- |
+| [Decreto nº 56.061/2010 (CROSS)](https://www.al.sp.gov.br/repositorio/legislacao/decreto/2010/decreto-56061-02.08.2010.html) | No estado de São Paulo, decreto que cria a Central de Regulação de Ofertas de Serviços de Saúde (CROSS), responsável pela regulação estadual da oferta de serviços de saúde do SUS. | Governo do Estado de São Paulo |
+| [Decreto nº 65.347/2020](https://www.al.sp.gov.br/repositorio/legislacao/decreto/2020/decreto-65347-09.12.2020.html) | No estado de São Paulo, decreto que regulamenta a aplicação da LGPD na administração pública estadual, incluindo a Secretaria da Saúde, e define controlador e encarregado. | Governo do Estado de São Paulo |
+| [Lei dos Direitos dos Usuários da Saúde (Lei nº 10.241/1999)](https://www.al.sp.gov.br/repositorio/legislacao/lei/1999/lei-10241-17.03.1999.html) | No estado de São Paulo, lei dos direitos dos usuários dos serviços de saúde, que garante o sigilo dos dados pessoais e o acesso ao prontuário. | Governo do Estado de São Paulo |
+| [Tabela SUS Paulista](https://www.saude.sp.gov.br/ses/perfil/cidadao/homepage/outros-destaques/tabela-sus-paulista) | No estado de São Paulo, complemento estadual pago sobre os valores da tabela SUS para procedimentos hospitalares, ambulatoriais e OPME, com tabelas, notas técnicas e painel. | SES-SP |
 
 **[↑ Voltar ao índice](#índice)**
 
