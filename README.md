@@ -12,7 +12,7 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: leis, órgãos oficia
 ![Idioma: português brasileiro](https://img.shields.io/badge/idioma-pt--BR-38bdf8?style=for-the-badge&labelColor=111111)
 ![Licença](https://img.shields.io/github/license/Luis-Fernando-R-Bueno/awesome-healthcare-brasil?style=for-the-badge&labelColor=111111&color=c8b5ff)
 
-![Um notebook sorridente, com espelho de médico e uma lupa, diz "Achei o link oficial!", ligado por um eletrocardiograma a um coração que bate, cercado por ícones das categorias da lista](assets/banner.svg)
+![Um coração vermelho sorridente bate no centro de um octógono, cercado por oito selos com as categorias da lista](assets/banner.svg)
 
 </div>
 
