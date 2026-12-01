@@ -6,6 +6,14 @@
 
 The project is not a system, a SaaS product, a web application or just a collection of links. Its purpose is to organize reliable technical knowledge that supports software development, systems integration, compliance, security, interoperability, hospital billing, supplementary health (private health plans), SUS (Brazil's public health system) and health research.
 
+The list grows in three directions, in this order of priority:
+
+1. **LGPD and privacy:** laws, ANPD regulations and guides for handling personal and sensitive health data.
+2. **Software development:** APIs, interoperability standards, terminologies, digital signatures and the rules that apply to health software.
+3. **Official pages and tools:** the systems, registries, tables and lookups used day to day in SUS and in supplementary health, such as SIGTAP, CNES and the TISS standard.
+
+Everything else (general health legislation, public bodies, information security, AI, research and funding) is kept as supporting references. They give context to the three directions and grow more slowly.
+
 ## Current Model
 
 The project structure was simplified to avoid unnecessary navigation.
@@ -34,31 +42,42 @@ awesome-healthcare-brasil/
 The layout is based on [awesome-repos](https://github.com/pawelborkar/awesome-repos). `README.md` follows this order (section names as they appear in the README):
 
 1. Header: a centered block with the title (starting with 🩺), an italic tagline, a row of tag-style links (index, how to contribute, about), the badges and the banner illustration (`assets/banner.svg`).
-2. Índice (index): a bulleted list linking to every category, in alphabetical order.
-3. The categories, as level-3 headings in alphabetical order. Each one has a table with the columns Referência, Descrição and Órgão, followed by a link back to the index.
+2. Índice (index): a nested bulleted list linking to every group and, under it, to each of its categories.
+3. The four groups, as level-2 headings in the order below, each with an italic one-line description. Inside each group, the categories are level-3 headings in alphabetical order. Each category has a table with the columns Referência, Descrição and Órgão, followed by a link back to the index.
 4. Como contribuir: the row format, the submission checklist and a link to [`CONTRIBUTING.md`](./CONTRIBUTING.md).
 5. Estado do projeto (project status) and Autor (author).
 
 ## Categories
 
-Category names are listed exactly as they appear in the README, in alphabetical order:
+Groups and category names are listed exactly as they appear in the README. Groups follow the priority of the three directions, and categories are in alphabetical order inside each group:
 
-1. Compliance e LGPD
-2. Convênios e Saúde Suplementar
-3. Desenvolvimento
-4. Faturamento Hospitalar
-5. Ferramentas
-6. Financeiro
-7. Glossário e Checklists
-8. Inteligência Artificial
-9. Interoperabilidade
-10. Legislação e Regulamentação
-11. Órgãos Oficiais
-12. Pesquisa
-13. Segurança da Informação
-14. SUS
+1. **LGPD e Privacidade**
+   - Guias de Proteção de Dados
+   - Leis e Regulamentos de Proteção de Dados
+2. **Desenvolvimento de Software**
+   - APIs e Integrações
+   - Assinatura e Certificação Digital
+   - Desenvolvimento Seguro e Acessível
+   - Padrões de Interoperabilidade
+   - Regulação de Software em Saúde
+   - Terminologias e Classificações
+3. **Páginas e Ferramentas Oficiais**
+   - Atenção Primária, Regulação e Vigilância
+   - Cadastros Nacionais
+   - Dados Abertos e Painéis
+   - Faturamento do SUS
+   - Medicamentos e Assistência Farmacêutica
+   - Saúde Suplementar
+4. **Referências de Apoio**
+   - Compliance e Transparência
+   - Financeiro
+   - Inteligência Artificial
+   - Legislação em Saúde
+   - Órgãos Oficiais
+   - Pesquisa
+   - Segurança da Informação
 
-A new category is added at the same time to the README (as a section and as an entry in the Índice, both in alphabetical order) and to the list above.
+Category names must be unique across the whole README, because each one becomes a link anchor. A new category is added at the same time to the README (as a section inside its group and as an entry in the Índice, both in alphabetical order) and to the list above. New groups are not created: a reference that does not fit the three directions goes under Referências de Apoio.
 
 ## Mission
 

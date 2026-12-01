@@ -59,11 +59,11 @@ Use the same source the list already uses for each type of reference:
 
 ### Same reference in more than one category
 
-This is allowed, and intentional. Use the same name and the same link, but write the description for how it is used in that category. For example, SIGTAP appears under **SUS**, **Faturamento Hospitalar** and **Ferramentas**, with different descriptions.
+This is allowed, and intentional. Use the same name and the same link, but write the description for how it is used in that category. For example, CADSUS appears under **Cadastros Nacionais** (the registry itself) and **APIs e Integrações** (its web service), with different descriptions. Do not repeat a reference when the description would be the same.
 
 ### New category
 
-Open an issue first to discuss the proposal. A new category is added at the same time to `README.md` (as a level-3 section with its own table and as an entry in the Índice, both in alphabetical order) and to the category list in [`ABOUT.md`](./ABOUT.md). Category headings have no emojis.
+Open an issue first to discuss the proposal. The list has four fixed groups: the three directions (LGPD e Privacidade, Desenvolvimento de Software and Páginas e Ferramentas Oficiais) and Referências de Apoio. A new category goes inside one of them and is added at the same time to `README.md` (as a level-3 section with its own table and as an entry in the Índice, both in alphabetical order within the group) and to the category list in [`ABOUT.md`](./ABOUT.md#categories). Category names must be unique across the README, and headings have no emojis.
 
 ## What is not accepted
 
