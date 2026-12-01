@@ -70,6 +70,7 @@ _Leis, regulamentos e guias para tratar dados pessoais e dados sensíveis de sa�
 | [Guia para Fornecedores de Produtos ou Serviços de TI](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-fornecedores-de-produtos-ou-servicos-de-tecnologia-da-informacao.pdf) | Guia da ANPD voltado a fornecedores de produtos ou serviços de tecnologia da informação que tratam dados pessoais. | ANPD |
 | [Relatório de Impacto à Proteção de Dados Pessoais (RIPD)](https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/relatorio-de-impacto-a-protecao-de-dados-pessoais-ripd) | Orientações sobre quando e como elaborar o RIPD, documento esperado em tratamentos de alto risco, como os de dados de saúde. | ANPD |
 | [Guia de Segurança da Informação para Agentes de Pequeno Porte](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte) | Medidas administrativas e técnicas de segurança para proteção de dados pessoais, com checklist de apoio. | ANPD |
+| [Guias e Modelos do PPSI 2.0](https://www.gov.br/governodigital/pt-br/privacidade-e-seguranca/ppsi-2.0/arquivos) | Página oficial com os guias e modelos editáveis do PPSI 2.0, como aviso de privacidade, registro das operações de tratamento (inventário de dados) e políticas e normas de segurança. | Secretaria de Governo Digital |
 | [Glossário ANPD](https://www.gov.br/anpd/pt-br/documentos-e-publicacoes/glossario-anpd) | Glossário oficial de proteção de dados pessoais e privacidade, incluindo conceitos úteis para dados de saúde. | ANPD |
 | [LGPD no Ministério da Saúde](https://www.gov.br/saude/pt-br/acesso-a-informacao/lgpd) | Página oficial sobre governança, direitos dos titulares e tratamento de dados pessoais no Ministério da Saúde. | Ministério da Saúde |
 
@@ -81,6 +82,7 @@ _Leis, regulamentos e guias para tratar dados pessoais e dados sensíveis de sa�
 | --- | --- | --- |
 | [Lei Geral de Proteção de Dados Pessoais (LGPD)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) | Lei federal que estabelece regras para tratamento de dados pessoais, incluindo dados pessoais sensíveis relacionados à saúde. | Presidência da República |
 | [Resolução CD/ANPD nº 2/2022](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022) | Regulamento de aplicação da LGPD para agentes de tratamento de pequeno porte, como microempresas e startups, com obrigações simplificadas e prazos diferenciados. | ANPD |
+| [Resolução CD/ANPD nº 4/2023](https://bibliotecadigital.mj.gov.br/handle/1/9179) | Regulamento de Dosimetria e Aplicação de Sanções Administrativas, que define como a ANPD calcula advertências e multas por descumprimento da LGPD. | ANPD |
 | [Resolução CD/ANPD nº 15/2024](https://bibliotecadigital.mj.gov.br/handle/1/12879) | Regulamento de Comunicação de Incidente de Segurança, que define quando e como avisar a ANPD e os titulares, com prazo de três dias úteis. | ANPD |
 | [Resolução CD/ANPD nº 18/2024](https://bibliotecadigital.mj.gov.br/handle/1/13151) | Regulamento sobre a atuação do encarregado pelo tratamento de dados pessoais, com regras de indicação, atribuições e conflito de interesse. | ANPD |
 | [Resolução CD/ANPD nº 19/2024](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024) | Regulamento de transferência internacional de dados pessoais, com cláusulas-padrão contratuais, relevante para sistemas hospedados em nuvem fora do país. | ANPD |
@@ -219,6 +221,7 @@ _Sistemas, cadastros, tabelas e consultas oficiais usados no dia a dia do SUS e 
 | [SISAB](https://sisaps.saude.gov.br/sistemas/sisab/) | Sistema de Informação em Saúde para a Atenção Básica, que recebe a produção registrada no e-SUS APS. | Ministério da Saúde |
 | [e-Gestor Atenção Primária](https://egestoraps.saude.gov.br/) | Portal de acesso dos gestores aos sistemas e relatórios da Atenção Primária à Saúde. | Ministério da Saúde |
 | [SISREG](https://sisregiii.saude.gov.br/) | Sistema de regulação para gerenciar a oferta de consultas, exames e leitos no SUS. | Ministério da Saúde |
+| [Regulação do Acesso e CNRAC](https://www.gov.br/saude/pt-br/acesso-a-informacao/gestao-do-sus/programacao-regulacao-controle-e-financiamento-da-mac/regulacao) | Página oficial da regulação do acesso no SUS, com as regras da Central Nacional de Regulação de Alta Complexidade (CNRAC), que organiza o encaminhamento de pacientes entre estados, e o manual do SisCNRAC. | Ministério da Saúde |
 | [SI-PNI](https://sipni.datasus.gov.br/) | Sistema de Informação do Programa Nacional de Imunizações, que registra as vacinas aplicadas no país. | DATASUS |
 | [SINAN](https://www.gov.br/saude/pt-br/composicao/svsa/sistemas-de-informacao/sinan) | Sistema de Informação de Agravos de Notificação, usado para registrar doenças e agravos de notificação compulsória. | Ministério da Saúde |
 | [e-SUS Notifica](https://notifica.saude.gov.br/) | Sistema on-line para notificação de casos de agravos como a síndrome gripal. | Ministério da Saúde |
@@ -236,6 +239,8 @@ _Sistemas, cadastros, tabelas e consultas oficiais usados no dia a dia do SUS e 
 | [CNES](https://cnes.datasus.gov.br/) | Cadastro Nacional de Estabelecimentos de Saúde, para consultar estabelecimentos, equipes, profissionais e serviços de saúde. | DATASUS |
 | [Cadastro Nacional de Usuários do SUS (CADSUS)](https://www.gov.br/conecta/catalogo/apis/cadsus-cadastro-de-usuarios-do-sus) | Cadastro que gera o número do Cartão Nacional de Saúde, usado para identificar o cidadão em todos os sistemas do SUS. | Ministério da Saúde |
 | [Busca por Médicos](https://portal.cfm.org.br/busca-medicos/) | Consulta pública do registro dos médicos nos Conselhos Regionais, útil para conferir o CRM e a situação do profissional. | CFM |
+| [Consultas ANVISA](https://consultas.anvisa.gov.br/) | Consulta dos registros de medicamentos, dispositivos médicos e empresas regularizados na ANVISA, útil para validar cadastros de produtos. | ANVISA |
+| [Consultar Dados e Planos da Operadora](https://www.gov.br/ans/pt-br/assuntos/contratacao-e-troca-de-plano/consultar-dados-e-planos-da-operadora) | Consulta do registro, da situação e dos planos das operadoras na ANS, útil para validar o cadastro de convênios. | ANS |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -283,6 +288,7 @@ _Sistemas, cadastros, tabelas e consultas oficiais usados no dia a dia do SUS e 
 | [Consultas ANVISA](https://consultas.anvisa.gov.br/) | Consulta pública de produtos regularizados, como medicamentos e dispositivos médicos, de empresas e de bulas, útil para validar cadastros. | ANVISA |
 | [Preços de Medicamentos (CMED)](https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos) | Listas de preços máximos de medicamentos definidas pela Câmara de Regulação do Mercado de Medicamentos, referência para cobrança. | ANVISA |
 | [Prescrição Eletrônica CFM](https://prescricaoeletronica.cfm.org.br/) | Plataforma do CFM para emitir prescrições médicas eletrônicas assinadas com certificado digital. | CFM |
+| [Programa Farmácia Popular do Brasil](https://www.gov.br/saude/pt-br/composicao/sectics/farmacia-popular) | Página oficial do programa, com as regras de credenciamento das farmácias e do sistema autorizador de vendas usado na dispensação. | Ministério da Saúde |
 
 **[↑ Voltar ao índice](#índice)**
 

@@ -29,7 +29,7 @@ body:
     id: orgao
     attributes:
       label: Órgão que publica
-      description: Sigla quando o órgão é conhecido por ela (ANS, ANPD, CFM). Para projetos não oficiais, use "Projeto independente".
+      description: Sigla quando o órgão é conhecido por ela (ANS, ANPD, CFM). Para órgãos estaduais ou municipais, inclua o local (SES-SP, SMS São Paulo-SP). Para projetos não oficiais, use "Projeto independente".
       placeholder: "Ex.: DATASUS"
     validations:
       required: true
@@ -53,6 +53,7 @@ body:
         - "Páginas e Ferramentas Oficiais › Cadastros Nacionais"
         - "Páginas e Ferramentas Oficiais › Dados Abertos e Painéis"
         - "Páginas e Ferramentas Oficiais › Faturamento do SUS"
+        - "Páginas e Ferramentas Oficiais › Fontes Estaduais e Municipais"
         - "Páginas e Ferramentas Oficiais › Medicamentos e Assistência Farmacêutica"
         - "Páginas e Ferramentas Oficiais › Saúde Suplementar"
         - "Referências de Apoio › Compliance e Transparência"

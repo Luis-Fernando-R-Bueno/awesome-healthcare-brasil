@@ -72,6 +72,7 @@ Groups and category names are listed exactly as they appear in the README. Group
    - Cadastros Nacionais
    - Dados Abertos e Painéis
    - Faturamento do SUS
+   - Fontes Estaduais e Municipais (added to the README with its first source)
    - Medicamentos e Assistência Farmacêutica
    - Saúde Suplementar
 4. **Referências de Apoio**
@@ -106,7 +107,7 @@ Be an open reference for developers, students, researchers, IT professionals, ho
 
 - The same reference may appear in more than one category whenever that is convenient for the reader, with a description focused on that use.
 - Each publishing body is written the same way in every row (acronym or full name), following the rule under "Writing an item" in [`CONTRIBUTING.md`](./CONTRIBUTING.md#writing-an-item).
-- Official sources come before blogs, videos or opinion pieces. Besides Brazilian public bodies and professional councils, the list accepts recognized international standards bodies and organizations (such as HL7, ISO, SNOMED International and WHO) and reference scientific libraries (such as SciELO and BVS). The only exception is the **Projetos da Comunidade** category, which lists useful non-official projects under a notice that they do not replace official sources. Its rows use `Projeto independente` in the Órgão column.
+- Official sources come before blogs, videos or opinion pieces. Besides Brazilian public bodies (federal, state and municipal) and professional councils, the list accepts recognized international standards bodies and organizations (such as HL7, ISO, SNOMED International and WHO) and reference scientific libraries (such as SciELO and BVS). The only exception is the **Projetos da Comunidade** category, which lists useful non-official projects under a notice that they do not replace official sources. Its rows use `Projeto independente` in the Órgão column. State and municipal sources are official and accepted, but they go only in the **Fontes Estaduais e Municipais** category, as described under "State and municipal sources" in [`CONTRIBUTING.md`](./CONTRIBUTING.md#state-and-municipal-sources).
 - Each type of reference links to a standard source (Planalto for laws, Saúde Legis for Ministry of Health ordinances, and so on), as listed under "Where to link" in [`CONTRIBUTING.md`](./CONTRIBUTING.md#where-to-link).
 
 ## Direction

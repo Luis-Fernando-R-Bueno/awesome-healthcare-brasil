@@ -40,7 +40,8 @@ Each reference is one row in its category's table, in Portuguese. The columns ar
 - **Órgão:** who publishes the reference, so it is clear who has the final word on the subject. Write each body the same way across the whole list, in Portuguese:
   - the acronym, when the body is known by it, such as `ANS`, `ANPD`, `CFM`, `CGU`, `CNS` (Conselho Nacional de Saúde) or `OMS`;
   - the full name for ministries, the Presidency and bodies without a well-known acronym, such as `Ministério da Saúde`, `Presidência da República` or `Secretaria de Governo Digital`;
-  - when two bodies publish together, both separated by a slash with no spaces, as in `BIREME/OPAS/OMS`.
+  - when two bodies publish together, both separated by a slash with no spaces, as in `BIREME/OPAS/OMS`;
+  - for state and municipal bodies, the acronym followed by the state or the city and state, as in `SES-SP` (Secretaria de Estado da Saúde de São Paulo) or `SMS São Paulo-SP` (Secretaria Municipal da Saúde de São Paulo).
 - **No pipes:** do not use the `|` character inside a cell, because it breaks the table.
 
 ### Where to link
@@ -56,6 +57,8 @@ Use the same source the list already uses for each type of reference:
 | ANPD resolutions | The resolution's page on the ANPD site or, when there is none, the Ministry of Justice digital library (`bibliotecadigital.mj.gov.br`) |
 | Systems, portals and public bodies | The system's own address or its official page on gov.br |
 | International standards and organizations | The page of the organization that publishes the standard, such as HL7, ISO, SNOMED International or WHO |
+| State and municipal laws and norms | The official legislation portal of the state or city, or the page of the health department that publishes the norm |
+| State and municipal systems and portals | The system's own address or its page on the official site of the health department |
 
 ### Same reference in more than one category
 
@@ -75,6 +78,19 @@ Useful non-official projects, such as tools and libraries built by independent d
 - have a working public page;
 - use `Projeto independente` in the Órgão column;
 - say in the description if it is still in development or requires login.
+
+### State and municipal sources
+
+Official sources from states and cities are accepted, such as systems, portals, norms and tables published by state (SES) and municipal (SMS) health departments. They go only in the **Fontes Estaduais e Municipais** category, under **Páginas e Ferramentas Oficiais**, so that the national categories stay valid for the whole country. The category is added to the README (as a section and as an entry in the Índice) together with its first source.
+
+A state or municipal source must:
+
+- be official, published by the state or city government or by one of its bodies;
+- be related to one of the three directions of the list, such as a state regulation system, a state billing rule or a state data protection norm for health;
+- start the description with where it applies, as in `No estado de São Paulo, ...` or `No município de Curitiba, ...`;
+- use the state or municipal body in the Órgão column, following the rule under [Writing an item](#writing-an-item).
+
+Rows in this category are sorted by state (UF) and then by name. When a federal source covers the same subject for the whole country, it comes first in its own category, and the state or municipal source only complements it.
 
 ## What is not accepted
 
