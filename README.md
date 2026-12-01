@@ -28,6 +28,7 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: LGPD, desenvolvimento
     -   [Assinatura e Certificação Digital](#assinatura-e-certificação-digital)
     -   [Desenvolvimento Seguro e Acessível](#desenvolvimento-seguro-e-acessível)
     -   [Padrões de Interoperabilidade](#padrões-de-interoperabilidade)
+    -   [Projetos da Comunidade](#projetos-da-comunidade)
     -   [Regulação de Software em Saúde](#regulação-de-software-em-saúde)
     -   [Terminologias e Classificações](#terminologias-e-classificações)
 -   [Páginas e Ferramentas Oficiais](#páginas-e-ferramentas-oficiais)
@@ -141,6 +142,16 @@ _APIs, padrões, terminologias e regras para quem constrói sistemas integrados 
 | [DICOMweb](https://www.dicomstandard.org/using/dicomweb) | Serviços web do DICOM para consultar, recuperar e armazenar imagens médicas por APIs RESTful. | DICOM Standards Committee |
 | [IHE](https://www.ihe.net/) | Perfis de integração que mostram como combinar padrões como HL7 e DICOM em fluxos clínicos reais. | IHE International |
 | [Componentes do Padrão TISS](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss/padrao-tiss-historico-das-versoes-dos-componentes-do-padrao-tiss) | Histórico de versões e vigências de cada componente do TISS, incluindo o Componente de Comunicação, cujos schemas XML (XSD) e WSDL servem para gerar e validar as mensagens entre operadoras e prestadores. | ANS |
+
+**[↑ Voltar ao índice](#índice)**
+
+### Projetos da Comunidade
+
+_Projetos não oficiais, mantidos por pessoas ou equipes independentes. Eles não substituem as fontes oficiais: confira regras e tabelas nos sistemas do governo._
+
+| Referência | Descrição | Órgão |
+| --- | --- | --- |
+| [AuditaAIH](https://audita-aih-sistema-oscp.vercel.app/) | Sistema de auditoria de AIH que confere procedimentos, compatibilidades do SIGTAP e regras do SISAIH01 antes do envio da produção hospitalar. Em desenvolvimento, com faturamento hospitalar completo previsto. Requer login. | Projeto independente |
 
 **[↑ Voltar ao índice](#índice)**
 

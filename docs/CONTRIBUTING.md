@@ -67,6 +67,15 @@ Repeat a reference whenever it is convenient, that is, whenever someone browsing
 
 Open an issue first to discuss the proposal. The list has four fixed groups: the three directions (LGPD e Privacidade, Desenvolvimento de Software and Páginas e Ferramentas Oficiais) and Referências de Apoio. A new category goes inside one of them and is added at the same time to `README.md` (as a level-3 section with its own table and as an entry in the Índice, both in alphabetical order within the group) and to the category list in [`ABOUT.md`](./ABOUT.md#categories). Category names must be unique across the README, and headings have no emojis.
 
+### Community projects
+
+Useful non-official projects, such as tools and libraries built by independent developers, go only in the **Projetos da Comunidade** category, under **Desenvolvimento de Software**. They never go in **Páginas e Ferramentas Oficiais**, even when the subject matches, so that no one mistakes them for official sources. A community project must:
+
+- be directly related to one of the three directions of the list;
+- have a working public page;
+- use `Projeto independente` in the Órgão column;
+- say in the description if it is still in development or requires login.
+
 ## What is not accepted
 
 - Blogs, videos and opinion pieces when official documentation exists on the same subject.

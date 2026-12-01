@@ -59,6 +59,7 @@ Groups and category names are listed exactly as they appear in the README. Group
    - Assinatura e Certificação Digital
    - Desenvolvimento Seguro e Acessível
    - Padrões de Interoperabilidade
+   - Projetos da Comunidade
    - Regulação de Software em Saúde
    - Terminologias e Classificações
 3. **Páginas e Ferramentas Oficiais**
@@ -100,7 +101,7 @@ Be an open reference for developers, students, researchers, IT professionals, ho
 
 - The same reference may appear in more than one category whenever that is convenient for the reader, with a description focused on that use.
 - Each publishing body is written the same way in every row (acronym or full name), following the rule under "Writing an item" in [`CONTRIBUTING.md`](./CONTRIBUTING.md#writing-an-item).
-- Official sources come before blogs, videos or opinion pieces. Besides Brazilian public bodies and professional councils, the list accepts recognized international standards bodies and organizations (such as HL7, ISO, SNOMED International and WHO) and reference scientific libraries (such as SciELO and BVS).
+- Official sources come before blogs, videos or opinion pieces. Besides Brazilian public bodies and professional councils, the list accepts recognized international standards bodies and organizations (such as HL7, ISO, SNOMED International and WHO) and reference scientific libraries (such as SciELO and BVS). The only exception is the **Projetos da Comunidade** category, which lists useful non-official projects under a notice that they do not replace official sources. Its rows use `Projeto independente` in the Órgão column.
 - Each type of reference links to a standard source (Planalto for laws, Saúde Legis for Ministry of Health ordinances, and so on), as listed under "Where to link" in [`CONTRIBUTING.md`](./CONTRIBUTING.md#where-to-link).
 
 ## Direction
