@@ -1,4 +1,4 @@
-<h1 align="center">🩺 Awesome Healthcare Brasil</h1>
+<h1 align="center">Awesome Healthcare Brasil</h1>
 
 <p align="center">
   <strong>Tudo sobre tecnologia em saúde no Brasil, num só lugar.</strong>
@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="#-sumário">
+  <a href="#sumário">
     <img src="https://img.shields.io/badge/Ver%20a%20lista-14b8a6?style=for-the-badge&logo=bookstack&logoColor=111111" alt="Ver a lista">
   </a>
-  <a href="#-como-contribuir">
+  <a href="#como-contribuir">
     <img src="https://img.shields.io/badge/Contribuir-111111?style=for-the-badge&logo=github&logoColor=14b8a6" alt="Contribuir">
   </a>
 </p>
@@ -28,28 +28,36 @@
 
 ---
 
-## 📚 Sumário
+## Sumário
 
-| Categoria | O que reúne |
-|---|---|
-| 📜 [Legislação e Regulamentação](#-legislação-e-regulamentação) | Leis, normas e bases regulatórias |
-| 🇧🇷 [Órgãos Oficiais](#-órgãos-oficiais) | Instituições públicas e reguladoras do setor |
-| 🏥 [SUS](#-sus) | Sistemas, cadastros e portais do Sistema Único de Saúde |
-| 🧾 [Faturamento Hospitalar](#-faturamento-hospitalar) | Codificação, produção, auditoria e processamento |
-| 🤝 [Convênios e Saúde Suplementar](#-convênios-e-saúde-suplementar) | Padrões e normas de operadoras e prestadores |
-| 💰 [Financeiro](#-financeiro) | Financiamento, orçamento e contas de saúde |
-| 📋 [Compliance e LGPD](#-compliance-e-lgpd) | Governança, privacidade e integridade |
-| 🔒 [Segurança da Informação](#-segurança-da-informação) | Proteção de sistemas e dados sensíveis de saúde |
-| 🔗 [Interoperabilidade](#-interoperabilidade) | Troca de dados clínicos, imagens e registros eletrônicos |
-| 💻 [Desenvolvimento](#-desenvolvimento) | APIs, padrões e guias para construir sistemas |
-| 🔬 [Pesquisa](#-pesquisa) | Ética em pesquisa e bases científicas |
-| 🧰 [Ferramentas](#-ferramentas) | Consulta, validação e tabulação |
-| 🤖 [Inteligência Artificial](#-inteligência-artificial) | Governança, ética e uso responsável de IA |
-| 📖 [Glossário e Checklists](#-glossário-e-checklists) | Conceitos padronizados e critérios verificáveis |
+<table>
+  <thead>
+    <tr>
+      <th align="left">Categoria</th>
+      <th align="left" width="100%">O que reúne</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td nowrap><a href="#legislação-e-regulamentação">Legislação e Regulamentação</a></td><td>Leis, normas e bases regulatórias</td></tr>
+    <tr><td nowrap><a href="#órgãos-oficiais">Órgãos Oficiais</a></td><td>Instituições públicas e reguladoras do setor</td></tr>
+    <tr><td nowrap><a href="#sus">SUS</a></td><td>Sistemas, cadastros e portais do Sistema Único de Saúde</td></tr>
+    <tr><td nowrap><a href="#faturamento-hospitalar">Faturamento Hospitalar</a></td><td>Codificação, produção, auditoria e processamento</td></tr>
+    <tr><td nowrap><a href="#convênios-e-saúde-suplementar">Convênios e Saúde Suplementar</a></td><td>Padrões e normas de operadoras e prestadores</td></tr>
+    <tr><td nowrap><a href="#financeiro">Financeiro</a></td><td>Financiamento, orçamento e contas de saúde</td></tr>
+    <tr><td nowrap><a href="#compliance-e-lgpd">Compliance e LGPD</a></td><td>Governança, privacidade e integridade</td></tr>
+    <tr><td nowrap><a href="#segurança-da-informação">Segurança da Informação</a></td><td>Proteção de sistemas e dados sensíveis de saúde</td></tr>
+    <tr><td nowrap><a href="#interoperabilidade">Interoperabilidade</a></td><td>Troca de dados clínicos, imagens e registros eletrônicos</td></tr>
+    <tr><td nowrap><a href="#desenvolvimento">Desenvolvimento</a></td><td>APIs, padrões e guias para construir sistemas</td></tr>
+    <tr><td nowrap><a href="#pesquisa">Pesquisa</a></td><td>Ética em pesquisa e bases científicas</td></tr>
+    <tr><td nowrap><a href="#ferramentas">Ferramentas</a></td><td>Consulta, validação e tabulação</td></tr>
+    <tr><td nowrap><a href="#inteligência-artificial">Inteligência Artificial</a></td><td>Governança, ética e uso responsável de IA</td></tr>
+    <tr><td nowrap><a href="#glossário-e-checklists">Glossário e Checklists</a></td><td>Conceitos padronizados e critérios verificáveis</td></tr>
+  </tbody>
+</table>
 
 ---
 
-## 📜 Legislação e Regulamentação
+## Legislação e Regulamentação
 
 _Leis, normas e bases regulatórias que impactam sistemas de saúde no Brasil._
 
@@ -61,9 +69,9 @@ _Leis, normas e bases regulatórias que impactam sistemas de saúde no Brasil._
 - [Resolução CFM nº 2.314/2022](https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2022/2314) - Norma que define e regulamenta a telemedicina como forma de serviço médico mediado por tecnologias de comunicação. Órgão: Conselho Federal de Medicina.
 - [Software como Dispositivo Médico (RDC nº 657/2022)](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2022/software-como-dispositivo-medico-perguntas-e-respostas) - Perguntas e respostas oficiais sobre a RDC nº 657/2022, que trata da regularização de software como dispositivo médico (SaMD), inclusive os desenvolvidos internamente por serviços de saúde. Órgão: ANVISA.
 
-**[⬆ voltar ao sumário](#-sumário)**
+**[↑ voltar ao sumário](#sumário)**
 
-## 🇧🇷 Órgãos Oficiais
+## Órgãos Oficiais
 
 _Instituições públicas e reguladoras que publicam sistemas, normas, dados e orientações para o setor._
 
@@ -80,9 +88,9 @@ _Instituições públicas e reguladoras que publicam sistemas, normas, dados e o
 - [Conselho Federal de Fisioterapia e Terapia Ocupacional (COFFITO)](https://www.coffito.gov.br/) - Autarquia que normatiza e fiscaliza o exercício da fisioterapia e da terapia ocupacional. Órgão: COFFITO.
 - [Conselho Federal de Nutrição (CFN)](https://cfn.org.br/) - Autarquia que normatiza e fiscaliza o exercício da nutrição. Órgão: CFN.
 
-**[⬆ voltar ao sumário](#-sumário)**
+**[↑ voltar ao sumário](#sumário)**
 
-## 🏥 SUS
+## SUS
 
 _Sistemas, cadastros e portais oficiais usados na operação, gestão e integração com o Sistema Único de Saúde._
 
@@ -93,9 +101,9 @@ _Sistemas, cadastros e portais oficiais usados na operação, gestão e integra�
 - [CNS - Cartão Nacional de Saúde (CADSUS)](https://www.gov.br/conecta/catalogo/apis/cadsus-cadastro-de-usuarios-do-sus) - Web service do Cadastro Nacional de Usuários do SUS (CADSUS), base do número do Cartão Nacional de Saúde que identifica o cidadão nos sistemas do SUS. Órgão: Ministério da Saúde.
 - [e-SUS APS](https://sisaps.saude.gov.br/esus/) - Estratégia e sistemas (PEC e CDS) para registro e informatização da Atenção Primária à Saúde, com envio de dados ao SISAB. Órgão: Ministério da Saúde.
 
-**[⬆ voltar ao sumário](#-sumário)**
+**[↑ voltar ao sumário](#sumário)**
 
-## 🧾 Faturamento Hospitalar
+## Faturamento Hospitalar
 
 _Referências para codificação, produção, auditoria e processamento financeiro-assistencial._
 
@@ -106,9 +114,9 @@ _Referências para codificação, produção, auditoria e processamento financei
 - [CID-10](http://www2.datasus.gov.br/cid10/V2008/cid10.htm) - Classificação Internacional de Doenças em uso no Brasil, usada na codificação de diagnósticos em AIH, APAC e guias TISS. Órgão: DATASUS.
 - [Classificação Brasileira de Ocupações (CBO)](https://cbo.mte.gov.br/cbosite/pages/home.jsf) - Classificação usada para identificar o profissional executante e validar a compatibilidade entre ocupação e procedimento no SIGTAP e nas guias TISS. Órgão: Ministério do Trabalho e Emprego.
 
-**[⬆ voltar ao sumário](#-sumário)**
+**[↑ voltar ao sumário](#sumário)**
 
-## 🤝 Convênios e Saúde Suplementar
+## Convênios e Saúde Suplementar
 
 _Padrões e normas usados por operadoras, prestadores, auditorias, autorizações e faturamento na saúde suplementar._
 
@@ -117,9 +125,9 @@ _Padrões e normas usados por operadoras, prestadores, auditorias, autorizaçõe
 - [Terminologia Unificada da Saúde Suplementar (TUSS)](https://www.gov.br/ans/pt-br/assuntos/prestadores/tiss-tuss) - Terminologia usada para padronizar eventos e procedimentos na saúde suplementar. Órgão: ANS.
 - [Rol de Procedimentos e Eventos em Saúde](https://www.gov.br/ans/pt-br/acesso-a-informacao/participacao-da-sociedade/atualizacao-do-rol-de-procedimentos) - Lista de procedimentos de cobertura obrigatória pelos planos de saúde conforme regras da ANS. Órgão: ANS.
 
-**[⬆ voltar ao sumário](#-sumário)**
+**[↑ voltar ao sumário](#sumário)**
 
-## 💰 Financeiro
+## Financeiro
 
 _Referências públicas sobre financiamento, orçamento, contas de saúde e indicadores financeiros._
 
@@ -127,9 +135,9 @@ _Referências públicas sobre financiamento, orçamento, contas de saúde e indi
 - [SIOPS](https://www.gov.br/saude/pt-br/acesso-a-informacao/siops) - Sistema de Informações sobre Orçamentos Públicos em Saúde. Órgão: Ministério da Saúde.
 - [Contas de Saúde](https://www.ibge.gov.br/estatisticas/sociais/saude.html) - Publicações e indicadores oficiais sobre despesas, consumo e financiamento da saúde no Brasil. Órgão: IBGE.
 
-**[⬆ voltar ao sumário](#-sumário)**
+**[↑ voltar ao sumário](#sumário)**
 
-## 📋 Compliance e LGPD
+## Compliance e LGPD
 
 _Governança, privacidade, proteção de dados, integridade e controles aplicáveis à saúde._
 
@@ -138,9 +146,9 @@ _Governança, privacidade, proteção de dados, integridade e controles aplicáv
 - [Programa de Integridade](https://www.gov.br/cgu/pt-br/assuntos/integridade-publica) - Referências oficiais sobre integridade pública, governança, riscos e controles. Órgão: Controladoria-Geral da União.
 - [Certificação SBIS de S-RES](https://sbis.org.br/certificacoes/certificacao-software/) - Processo criado em parceria entre SBIS e CFM que avalia qualidade, segurança, privacidade e conformidade de Sistemas de Registro Eletrônico de Saúde, incluindo o suporte legal para eliminação do papel. Órgão: Sociedade Brasileira de Informática em Saúde (SBIS).
 
-**[⬆ voltar ao sumário](#-sumário)**
+**[↑ voltar ao sumário](#sumário)**
 
-## 🔒 Segurança da Informação
+## Segurança da Informação
 
 _Boas práticas, normas e referências para proteger sistemas, dados pessoais e dados sensíveis de saúde._
 
@@ -149,9 +157,9 @@ _Boas práticas, normas e referências para proteger sistemas, dados pessoais e 
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/) - Referência internacional sobre riscos críticos de segurança em aplicações web. Órgão: OWASP Foundation.
 - [ISO/IEC 27001](https://www.iso.org/standard/27001) - Norma internacional para sistemas de gestão de segurança da informação. Órgão: ISO.
 
-**[⬆ voltar ao sumário](#-sumário)**
+**[↑ voltar ao sumário](#sumário)**
 
-## 🔗 Interoperabilidade
+## Interoperabilidade
 
 _Padrões e organizações relacionados à troca de dados clínicos, administrativos, imagens médicas e registros eletrônicos._
 
@@ -162,9 +170,9 @@ _Padrões e organizações relacionados à troca de dados clínicos, administrat
 - [Rede Nacional de Dados em Saúde (RNDS)](https://www.gov.br/saude/pt-br/composicao/seidigi/rnds) - Estratégia nacional para integração e compartilhamento de informações em saúde no Brasil. Órgão: Ministério da Saúde.
 - [CID-11](https://icd.who.int/browse/latest-release/mms/pt) - Versão em português da 11ª revisão da Classificação Internacional de Doenças, terminologia digital com adoção prevista no Brasil a partir de 2027. Órgão: Organização Mundial da Saúde.
 
-**[⬆ voltar ao sumário](#-sumário)**
+**[↑ voltar ao sumário](#sumário)**
 
-## 💻 Desenvolvimento
+## Desenvolvimento
 
 _Padrões, APIs e guias úteis para quem constrói sistemas integrados ao ecossistema público e regulado._
 
@@ -172,9 +180,9 @@ _Padrões, APIs e guias úteis para quem constrói sistemas integrados ao ecossi
 - [ePING](https://www.gov.br/governodigital/pt-br/governanca-de-dados/e-ping-padroes-de-interoperabilidade) - Padrões de interoperabilidade de governo eletrônico para integração entre sistemas públicos. Órgão: Governo Federal.
 - [Design System GOV.BR](https://www.gov.br/ds/) - Sistema de design oficial para interfaces digitais do governo brasileiro. Órgão: Governo Federal.
 
-**[⬆ voltar ao sumário](#-sumário)**
+**[↑ voltar ao sumário](#sumário)**
 
-## 🔬 Pesquisa
+## Pesquisa
 
 _Fontes para ética em pesquisa, bases científicas e produção de conhecimento em saúde._
 
@@ -182,9 +190,9 @@ _Fontes para ética em pesquisa, bases científicas e produção de conhecimento
 - [Comissão Nacional de Ética em Pesquisa (CONEP)](https://conselho.saude.gov.br/comissoes-cns/conep/) - Instância nacional responsável por normas e acompanhamento ético de pesquisas envolvendo seres humanos. Órgão: Conselho Nacional de Saúde.
 - [Biblioteca Virtual em Saúde (BVS)](https://bvsalud.org/) - Portal de informação científica e técnica em saúde para acesso a bases bibliográficas e publicações. Órgão: BIREME/OPAS/OMS.
 
-**[⬆ voltar ao sumário](#-sumário)**
+**[↑ voltar ao sumário](#sumário)**
 
-## 🧰 Ferramentas
+## Ferramentas
 
 _Portais e utilitários públicos para consulta, validação, tabulação e padronização._
 
@@ -193,9 +201,9 @@ _Portais e utilitários públicos para consulta, validação, tabulação e padr
 - [SIGTAP](http://sigtap.datasus.gov.br/) - Ferramenta oficial para consulta de procedimentos, regras e atributos da tabela SUS. Órgão: DATASUS.
 - [Componentes do Padrão TISS](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss/padrao-tiss-historico-das-versoes-dos-componentes-do-padrao-tiss) - Histórico de versões e vigências de cada componente do TISS, incluindo o Componente de Comunicação, cujos schemas XML (XSD) e WSDL servem para gerar e validar as mensagens entre operadoras e prestadores. Órgão: ANS.
 
-**[⬆ voltar ao sumário](#-sumário)**
+**[↑ voltar ao sumário](#sumário)**
 
-## 🤖 Inteligência Artificial
+## Inteligência Artificial
 
 _Referências para governança, ética, validação e uso responsável de IA em saúde._
 
@@ -204,9 +212,9 @@ _Referências para governança, ética, validação e uso responsável de IA em 
 - [WHO Guidance on Artificial Intelligence for Health](https://www.who.int/health-topics/artificial-intelligence) - Orientações internacionais sobre governança, segurança, validação e uso responsável de IA em saúde. Órgão: World Health Organization.
 - [Software como Dispositivo Médico (RDC nº 657/2022)](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2022/software-como-dispositivo-medico-perguntas-e-respostas) - Regra que também alcança softwares com IA quando têm finalidade médica, como apoio a diagnóstico ou cálculo de dose, exigindo regularização na ANVISA. Órgão: ANVISA.
 
-**[⬆ voltar ao sumário](#-sumário)**
+**[↑ voltar ao sumário](#sumário)**
 
-## 📖 Glossário e Checklists
+## Glossário e Checklists
 
 _Materiais para padronizar conceitos e transformar referências em critérios verificáveis._
 
@@ -214,11 +222,11 @@ _Materiais para padronizar conceitos e transformar referências em critérios ve
 - [TUSS](https://www.gov.br/ans/pt-br/assuntos/prestadores/tiss-tuss) - Terminologia oficial usada na padronização de procedimentos e eventos da saúde suplementar. Órgão: ANS.
 - [OWASP Application Security Verification Standard](https://owasp.org/www-project-application-security-verification-standard/) - Referência técnica para checklists de verificação de segurança em aplicações. Órgão: OWASP Foundation.
 
-**[⬆ voltar ao sumário](#-sumário)**
+**[↑ voltar ao sumário](#sumário)**
 
 ---
 
-## 🌱 Como contribuir
+## Como contribuir
 
 Contribuições são bem-vindas! Para sugerir uma referência, abra uma **issue** ou um **pull request** adicionando o item na categoria certa, no formato:
 
@@ -239,15 +247,15 @@ O passo a passo completo, as regras de escrita e a verificação automática de 
 
 ---
 
-## 🚦 Estado do projeto
+## Estado do projeto
 
-🟠 **Em estruturação.** A lista já cobre as principais áreas da tecnologia em saúde no Brasil, com referências oficiais e descrições objetivas. O README continua sendo a porta de entrada principal: o conteúdo só será separado em outros arquivos quando isso trouxer ganho real de manutenção e navegação.
+**Em estruturação.** A lista já cobre as principais áreas da tecnologia em saúde no Brasil, com referências oficiais e descrições objetivas. O README continua sendo a porta de entrada principal: o conteúdo só será separado em outros arquivos quando isso trouxer ganho real de manutenção e navegação.
 
 As convenções, a missão e a visão do projeto estão em [`docs/ABOUT.md`](./docs/ABOUT.md) (em inglês).
 
 ---
 
-## 👨‍💻 Autor
+## Autor
 
 Organizado por **Luis Fernando Rodrigues Bueno.**
 
@@ -260,9 +268,9 @@ Organizado por **Luis Fernando Rodrigues Bueno.**
   </a>
 </p>
 
-Se a lista te ajudou, deixe uma ⭐ no repositório. Ela ajuda mais gente a encontrar estas referências!
+Se a lista te ajudou, deixe uma estrela no repositório. Ela ajuda mais gente a encontrar estas referências!
 
 <p align="center">
   <br>
-  <strong>Feito com 💚 para a saúde digital no Brasil.</strong>
+  <strong>Feito com ❤️ para a saúde digital no Brasil.</strong>
 </p>

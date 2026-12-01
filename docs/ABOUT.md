@@ -69,9 +69,9 @@ Be an open reference for developers, students, researchers, IT professionals, ho
 ## Conventions
 
 - The list (`README.md`) is written in Brazilian Portuguese. Project documentation in `docs/` is written in English, with English file names.
-- Plain Markdown.
-- Consistent headings.
-- Emojis are used only as navigation aids, one per section heading. In headings linked from the table of contents, use emojis without the variation selector (`U+FE0F`, as in ⚖️ or 🗺️), because it breaks the link anchor on GitHub.
+- Plain Markdown, except for the README introduction and table of contents, which use HTML for layout.
+- The table of contents (Sumário) is an HTML table so it spans the full page width: GitHub renders Markdown tables only as wide as their content. The description column has `width="100%"` and the category cells have `nowrap`. Each new category needs a new row there.
+- Consistent headings, with no emojis. The only emoji in the README is the heart in the closing line.
 - Each reference is described with name, publishing body, description, URL and category, on a single line, in Portuguese:
 
 ```markdown

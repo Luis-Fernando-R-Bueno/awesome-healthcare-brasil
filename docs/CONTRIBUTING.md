@@ -1,4 +1,4 @@
-# 🌱 Contributing
+# Contributing
 
 Thank you for helping improve **Awesome Healthcare Brasil**! This guide explains how to suggest references, how to write each item and what happens after you submit a contribution.
 
@@ -6,7 +6,7 @@ The list itself is written in Brazilian Portuguese, and so is every item you add
 
 Before you start, it helps to know two places:
 
-- [`README.md`](../README.md) is the list. References are added there, and it also holds the [submission checklist](../README.md#-como-contribuir).
+- [`README.md`](../README.md) is the list. References are added there, and it also holds the [submission checklist](../README.md#como-contribuir).
 - [`ABOUT.md`](./ABOUT.md) covers the project's mission, vision and conventions.
 
 ## Ways to contribute
@@ -21,9 +21,9 @@ Before you start, it helps to know two places:
 
 1. Fork the repository and create a branch for your change.
 2. Edit `README.md`, placing the item in the right category and in the format described below.
-3. Go through the [submission checklist](../README.md#-como-contribuir).
+3. Go through the [submission checklist](../README.md#como-contribuir).
 4. Open the pull request explaining what you added and where the information comes from.
-5. Wait for the [automatic link check](#-automatic-link-checking). If it reports a problem, fix it or explain it in the pull request.
+5. Wait for the [automatic link check](#automatic-link-checking). If it reports a problem, fix it or explain it in the pull request.
 
 ## Writing an item
 
@@ -45,7 +45,7 @@ This is allowed, and intentional. Use the same name and the same link, but write
 
 ### New category
 
-Open an issue first to discuss the proposal. A new category is added at the same time to `README.md`, to its table of contents and to the category list in [`ABOUT.md`](./ABOUT.md). In the heading, use an emoji without the variation selector (`U+FE0F`), because it breaks the link anchor on GitHub.
+Open an issue first to discuss the proposal. A new category is added at the same time to `README.md`, as a new row in its table of contents, and to the category list in [`ABOUT.md`](./ABOUT.md). Headings have no emojis.
 
 ## What is not accepted
 
@@ -53,7 +53,7 @@ Open an issue first to discuss the proposal. A new category is added at the same
 - Product or company pages with a commercial purpose.
 - Shortened links or links with tracking parameters.
 
-## 🔎 Automatic link checking
+## Automatic link checking
 
 A GitHub Action ([`.github/workflows/links.yml`](../.github/workflows/links.yml)) uses [lychee](https://lychee.cli.rs/) to test every link in the Markdown files. Its configuration is in [`lychee.toml`](../lychee.toml).
 
