@@ -19,6 +19,8 @@ awesome-healthcare-brasil/
 ├── README.md              the list: introduction, table of contents, categories, how to contribute and project status
 ├── LICENSE                MIT license
 ├── lychee.toml            configuration for the automatic link check
+├── assets/
+│   └── banner.svg         animated illustration shown at the top of the README
 ├── docs/
 │   ├── ABOUT.md           identity, mission, vision and project conventions
 │   └── CONTRIBUTING.md    contribution steps, writing rules and link checking
@@ -31,7 +33,7 @@ awesome-healthcare-brasil/
 
 The layout is based on [awesome-repos](https://github.com/pawelborkar/awesome-repos). `README.md` follows this order (section names as they appear in the README):
 
-1. Header: a centered block with the title, an italic tagline, a line of links (index, how to contribute, about) and the badges.
+1. Header: a centered block with the title, an italic tagline, a line of links (index, how to contribute, about), the badges and the banner illustration (`assets/banner.svg`).
 2. Índice (index): a bulleted list linking to every category, in alphabetical order.
 3. The categories, as level-3 headings in alphabetical order. Each one has a table with the columns Referência, Descrição and Órgão, followed by a link back to the index.
 4. Como contribuir: the row format, the submission checklist and a link to [`CONTRIBUTING.md`](./CONTRIBUTING.md).
